@@ -3216,150 +3216,98 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjklkk\/index.m3u8",
-        "stream_link": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjklkk\/index.m3u8"
+        "stream_link": "https:\/\/tvsen5.aynaott.com\/Tndtrtnudrnurtmu\/index.m3u8",
+        "url": "https:\/\/tvsen5.aynaott.com\/Tndtrtnudrnurtmu\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "url": "http:\/\/103.16.24.4:8083\/14.m3u8",
-        "stream_link": "http:\/\/103.16.24.4:8083\/14.m3u8"
+        "stream_link": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjklkk\/index.m3u8",
+        "url": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjklkk\/index.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "url": "http:\/\/45.117.61.162\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8",
-        "stream_link": "http:\/\/45.117.61.162\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8"
+        "stream_link": "http:\/\/103.16.24.4:8083\/14.m3u8",
+        "url": "http:\/\/103.16.24.4:8083\/14.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "url": "https:\/\/flussonic.defineatoz.com\/TSports2\/tracks-v1a1\/mono.m3u8",
-        "stream_link": "https:\/\/flussonic.defineatoz.com\/TSports2\/tracks-v1a1\/mono.m3u8"
+        "stream_link": "http:\/\/45.117.61.162\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8",
+        "url": "http:\/\/45.117.61.162\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "url": "http:\/\/103.151.60.162:2122\/play\/a030\/index.m3u8",
-        "stream_link": "http:\/\/103.151.60.162:2122\/play\/a030\/index.m3u8"
+        "stream_link": "https:\/\/flussonic.defineatoz.com\/TSports2\/tracks-v1a1\/mono.m3u8",
+        "url": "https:\/\/flussonic.defineatoz.com\/TSports2\/tracks-v1a1\/mono.m3u8"
       },
       {
         "name": "Server 6",
         "display_name": "Server 6",
-        "url": "http:\/\/livetv.akr4m.com:8080\/bdtv\/restrem\/02.m3u8",
-        "stream_link": "http:\/\/livetv.akr4m.com:8080\/bdtv\/restrem\/02.m3u8"
+        "stream_link": "http:\/\/103.151.60.162:2122\/play\/a030\/index.m3u8",
+        "url": "http:\/\/103.151.60.162:2122\/play\/a030\/index.m3u8"
       },
       {
         "name": "Server 7",
         "display_name": "Server 7",
-        "url": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjkl\/tracks-v1a1\/mono.ts.m3u8",
-        "stream_link": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjkl\/tracks-v1a1\/mono.ts.m3u8"
-      },
-      {
-        "name": "Server 8",
-        "display_name": "Server 8",
-        "url": "https:\/\/flussonic.deltainfonet.com\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8",
-        "stream_link": "https:\/\/flussonic.deltainfonet.com\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8"
-      },
-      {
-        "name": "Server 9",
-        "display_name": "Server 9",
-        "url": "https:\/\/bdixtvbd.netlify.app\/stream\/sports1\/playlist.m3u8",
-        "stream_link": "https:\/\/bdixtvbd.netlify.app\/stream\/sports1\/playlist.m3u8"
-      },
-      {
-        "name": "Server 10",
-        "display_name": "Server 10",
-        "url": "http:\/\/103.114.11.37:8081\/T-Sports-FHD\/index.m3u8?token=dsgdfgsdfgasf",
-        "stream_link": "http:\/\/103.114.11.37:8081\/T-Sports-FHD\/index.m3u8?token=dsgdfgsdfgasf"
-      },
-      {
-        "name": "Server 11",
-        "display_name": "Server 11",
-        "url": "https:\/\/flussonic.defineatoz.com\/backup\/tracks-v1a1\/mono.m3u8",
-        "stream_link": "https:\/\/flussonic.defineatoz.com\/backup\/tracks-v1a1\/mono.m3u8"
+        "stream_link": "http:\/\/livetv.akr4m.com:8080\/bdtv\/restrem\/02.m3u8",
+        "url": "http:\/\/livetv.akr4m.com:8080\/bdtv\/restrem\/02.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjklkk\/index.m3u8",
-        "stream_link": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjklkk\/index.m3u8"
+        "stream_link": "https:\/\/tvsen5.aynaott.com\/Tndtrtnudrnurtmu\/index.m3u8",
+        "url": "https:\/\/tvsen5.aynaott.com\/Tndtrtnudrnurtmu\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "url": "http:\/\/103.16.24.4:8083\/14.m3u8",
-        "stream_link": "http:\/\/103.16.24.4:8083\/14.m3u8"
+        "stream_link": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjklkk\/index.m3u8",
+        "url": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjklkk\/index.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "url": "http:\/\/45.117.61.162\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8",
-        "stream_link": "http:\/\/45.117.61.162\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8"
+        "stream_link": "http:\/\/103.16.24.4:8083\/14.m3u8",
+        "url": "http:\/\/103.16.24.4:8083\/14.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "url": "https:\/\/flussonic.defineatoz.com\/TSports2\/tracks-v1a1\/mono.m3u8",
-        "stream_link": "https:\/\/flussonic.defineatoz.com\/TSports2\/tracks-v1a1\/mono.m3u8"
+        "stream_link": "http:\/\/45.117.61.162\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8",
+        "url": "http:\/\/45.117.61.162\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "url": "http:\/\/103.151.60.162:2122\/play\/a030\/index.m3u8",
-        "stream_link": "http:\/\/103.151.60.162:2122\/play\/a030\/index.m3u8"
+        "stream_link": "https:\/\/flussonic.defineatoz.com\/TSports2\/tracks-v1a1\/mono.m3u8",
+        "url": "https:\/\/flussonic.defineatoz.com\/TSports2\/tracks-v1a1\/mono.m3u8"
       },
       {
         "name": "Server 6",
         "display_name": "Server 6",
-        "url": "http:\/\/livetv.akr4m.com:8080\/bdtv\/restrem\/02.m3u8",
-        "stream_link": "http:\/\/livetv.akr4m.com:8080\/bdtv\/restrem\/02.m3u8"
+        "stream_link": "http:\/\/103.151.60.162:2122\/play\/a030\/index.m3u8",
+        "url": "http:\/\/103.151.60.162:2122\/play\/a030\/index.m3u8"
       },
       {
         "name": "Server 7",
         "display_name": "Server 7",
-        "url": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjkl\/tracks-v1a1\/mono.ts.m3u8",
-        "stream_link": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjkl\/tracks-v1a1\/mono.ts.m3u8"
-      },
-      {
-        "name": "Server 8",
-        "display_name": "Server 8",
-        "url": "https:\/\/flussonic.deltainfonet.com\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8",
-        "stream_link": "https:\/\/flussonic.deltainfonet.com\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8"
-      },
-      {
-        "name": "Server 9",
-        "display_name": "Server 9",
-        "url": "https:\/\/bdixtvbd.netlify.app\/stream\/sports1\/playlist.m3u8",
-        "stream_link": "https:\/\/bdixtvbd.netlify.app\/stream\/sports1\/playlist.m3u8"
-      },
-      {
-        "name": "Server 10",
-        "display_name": "Server 10",
-        "url": "http:\/\/103.114.11.37:8081\/T-Sports-FHD\/index.m3u8?token=dsgdfgsdfgasf",
-        "stream_link": "http:\/\/103.114.11.37:8081\/T-Sports-FHD\/index.m3u8?token=dsgdfgsdfgasf"
-      },
-      {
-        "name": "Server 11",
-        "display_name": "Server 11",
-        "url": "https:\/\/flussonic.defineatoz.com\/backup\/tracks-v1a1\/mono.m3u8",
-        "stream_link": "https:\/\/flussonic.defineatoz.com\/backup\/tracks-v1a1\/mono.m3u8"
+        "stream_link": "http:\/\/livetv.akr4m.com:8080\/bdtv\/restrem\/02.m3u8",
+        "url": "http:\/\/livetv.akr4m.com:8080\/bdtv\/restrem\/02.m3u8"
       }
     ],
-    "url": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjklkk\/index.m3u8",
-    "server1": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjklkk\/index.m3u8",
-    "server2": "http:\/\/103.16.24.4:8083\/14.m3u8",
-    "server3": "http:\/\/45.117.61.162\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8",
-    "server4": "https:\/\/flussonic.defineatoz.com\/TSports2\/tracks-v1a1\/mono.m3u8",
-    "server5": "http:\/\/103.151.60.162:2122\/play\/a030\/index.m3u8",
-    "server6": "http:\/\/livetv.akr4m.com:8080\/bdtv\/restrem\/02.m3u8",
-    "server7": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjkl\/tracks-v1a1\/mono.ts.m3u8",
-    "server8": "https:\/\/flussonic.deltainfonet.com\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8",
-    "server9": "https:\/\/bdixtvbd.netlify.app\/stream\/sports1\/playlist.m3u8",
-    "server10": "http:\/\/103.114.11.37:8081\/T-Sports-FHD\/index.m3u8?token=dsgdfgsdfgasf",
-    "server11": "https:\/\/flussonic.defineatoz.com\/backup\/tracks-v1a1\/mono.m3u8"
+    "url": "https:\/\/tvsen5.aynaott.com\/Tndtrtnudrnurtmu\/index.m3u8",
+    "server1": "https:\/\/tvsen5.aynaott.com\/Tndtrtnudrnurtmu\/index.m3u8",
+    "server2": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjklkk\/index.m3u8",
+    "server3": "http:\/\/103.16.24.4:8083\/14.m3u8",
+    "server4": "http:\/\/45.117.61.162\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8",
+    "server5": "https:\/\/flussonic.defineatoz.com\/TSports2\/tracks-v1a1\/mono.m3u8",
+    "server6": "http:\/\/103.151.60.162:2122\/play\/a030\/index.m3u8",
+    "server7": "http:\/\/livetv.akr4m.com:8080\/bdtv\/restrem\/02.m3u8"
   },
   {
     "id": "46",
@@ -8164,40 +8112,40 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/tvsen6.aynaott.com\/TjGR1cgnhxfhxfgnfgnj\/index.m3u8",
-        "url": "https:\/\/tvsen6.aynaott.com\/TjGR1cgnhxfhxfgnfgnj\/index.m3u8"
+        "url": "https:\/\/tvsen6.aynaott.com\/TjGR1cgnhxfhxfgnfgnj\/index.m3u8",
+        "stream_link": "https:\/\/tvsen6.aynaott.com\/TjGR1cgnhxfhxfgnfgnj\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/tvsen6.aynaott.com\/TjGR1GcxKetHNVcMVxbq\/index.m3u8",
-        "url": "https:\/\/tvsen6.aynaott.com\/TjGR1GcxKetHNVcMVxbq\/index.m3u8"
+        "url": "https:\/\/tvsen6.aynaott.com\/TjGR1GcxKetHNVcMVxbq\/index.m3u8",
+        "stream_link": "https:\/\/tvsen6.aynaott.com\/TjGR1GcxKetHNVcMVxbq\/index.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "https:\/\/tvsen6.aynaott.com\/AQLYTPfXtjm5x7zj7AsM\/index.m3u8",
-        "url": "https:\/\/tvsen6.aynaott.com\/AQLYTPfXtjm5x7zj7AsM\/index.m3u8"
+        "url": "https:\/\/tvsen6.aynaott.com\/AQLYTPfXtjm5x7zj7AsM\/index.m3u8",
+        "stream_link": "https:\/\/tvsen6.aynaott.com\/AQLYTPfXtjm5x7zj7AsM\/index.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/tvsen6.aynaott.com\/TjGR1cgnhxfhxfgnfgnj\/index.m3u8",
-        "url": "https:\/\/tvsen6.aynaott.com\/TjGR1cgnhxfhxfgnfgnj\/index.m3u8"
+        "url": "https:\/\/tvsen6.aynaott.com\/TjGR1cgnhxfhxfgnfgnj\/index.m3u8",
+        "stream_link": "https:\/\/tvsen6.aynaott.com\/TjGR1cgnhxfhxfgnfgnj\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/tvsen6.aynaott.com\/TjGR1GcxKetHNVcMVxbq\/index.m3u8",
-        "url": "https:\/\/tvsen6.aynaott.com\/TjGR1GcxKetHNVcMVxbq\/index.m3u8"
+        "url": "https:\/\/tvsen6.aynaott.com\/TjGR1GcxKetHNVcMVxbq\/index.m3u8",
+        "stream_link": "https:\/\/tvsen6.aynaott.com\/TjGR1GcxKetHNVcMVxbq\/index.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "https:\/\/tvsen6.aynaott.com\/AQLYTPfXtjm5x7zj7AsM\/index.m3u8",
-        "url": "https:\/\/tvsen6.aynaott.com\/AQLYTPfXtjm5x7zj7AsM\/index.m3u8"
+        "url": "https:\/\/tvsen6.aynaott.com\/AQLYTPfXtjm5x7zj7AsM\/index.m3u8",
+        "stream_link": "https:\/\/tvsen6.aynaott.com\/AQLYTPfXtjm5x7zj7AsM\/index.m3u8"
       }
     ],
     "url": "https:\/\/tvsen6.aynaott.com\/TjGR1cgnhxfhxfgnfgnj\/index.m3u8",
@@ -8937,14 +8885,14 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/ranacable.duckdns.org\/Bprimebangla\/tracks-v1a1\/mono.m3u8",
-        "url": "https:\/\/ranacable.duckdns.org\/Bprimebangla\/tracks-v1a1\/mono.m3u8"
+        "url": "https:\/\/ranacable.duckdns.org\/Bprimebangla\/tracks-v1a1\/mono.m3u8",
+        "stream_link": "https:\/\/ranacable.duckdns.org\/Bprimebangla\/tracks-v1a1\/mono.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/ranacable.duckdns.org\/Bprimebangla\/index.m3u8",
-        "url": "https:\/\/ranacable.duckdns.org\/Bprimebangla\/index.m3u8"
+        "url": "https:\/\/ranacable.duckdns.org\/Bprimebangla\/index.m3u8",
+        "stream_link": "https:\/\/ranacable.duckdns.org\/Bprimebangla\/index.m3u8"
       }
     ],
     "logo": "https:\/\/bhoomtv.org\/wp-content\/uploads\/2026\/06\/ChatGPT-Image-Jun-26-2026-07_44_34-PM-1-200x300.png",
@@ -8954,14 +8902,14 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/ranacable.duckdns.org\/Bprimebangla\/tracks-v1a1\/mono.m3u8",
-        "url": "https:\/\/ranacable.duckdns.org\/Bprimebangla\/tracks-v1a1\/mono.m3u8"
+        "url": "https:\/\/ranacable.duckdns.org\/Bprimebangla\/tracks-v1a1\/mono.m3u8",
+        "stream_link": "https:\/\/ranacable.duckdns.org\/Bprimebangla\/tracks-v1a1\/mono.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/ranacable.duckdns.org\/Bprimebangla\/index.m3u8",
-        "url": "https:\/\/ranacable.duckdns.org\/Bprimebangla\/index.m3u8"
+        "url": "https:\/\/ranacable.duckdns.org\/Bprimebangla\/index.m3u8",
+        "stream_link": "https:\/\/ranacable.duckdns.org\/Bprimebangla\/index.m3u8"
       }
     ],
     "server1": "https:\/\/ranacable.duckdns.org\/Bprimebangla\/tracks-v1a1\/mono.m3u8",
@@ -9026,54 +8974,54 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/bdix.ottking.top:8082\/Sami-TV-Web\/index.m3u8",
-        "url": "https:\/\/bdix.ottking.top:8082\/Sami-TV-Web\/index.m3u8"
+        "url": "https:\/\/bdix.ottking.top:8082\/Sami-TV-Web\/index.m3u8",
+        "stream_link": "https:\/\/bdix.ottking.top:8082\/Sami-TV-Web\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/bdix.ottking.top:8082\/Sami-TV\/video.m3u8?token=Sami-TV",
-        "url": "https:\/\/bdix.ottking.top:8082\/Sami-TV\/video.m3u8?token=Sami-TV"
+        "url": "https:\/\/bdix.ottking.top:8082\/Sami-TV\/video.m3u8?token=Sami-TV",
+        "stream_link": "https:\/\/bdix.ottking.top:8082\/Sami-TV\/video.m3u8?token=Sami-TV"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "http:\/\/103.238.115.159:8080\/samitv\/index.m3u8",
         "url": "http:\/\/103.238.115.159:8080\/samitv\/index.m3u8",
+        "stream_link": "http:\/\/103.238.115.159:8080\/samitv\/index.m3u8",
         "user_agent": "DevM3U-Player"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "https:\/\/bdix.ottking.top:8082\/Sami-TV\/video.m3u8?token=Sami-TV",
-        "url": "https:\/\/bdix.ottking.top:8082\/Sami-TV\/video.m3u8?token=Sami-TV"
+        "url": "https:\/\/bdix.ottking.top:8082\/Sami-TV\/video.m3u8?token=Sami-TV",
+        "stream_link": "https:\/\/bdix.ottking.top:8082\/Sami-TV\/video.m3u8?token=Sami-TV"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/bdix.ottking.top:8082\/Sami-TV-Web\/index.m3u8",
-        "url": "https:\/\/bdix.ottking.top:8082\/Sami-TV-Web\/index.m3u8"
+        "url": "https:\/\/bdix.ottking.top:8082\/Sami-TV-Web\/index.m3u8",
+        "stream_link": "https:\/\/bdix.ottking.top:8082\/Sami-TV-Web\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/bdix.ottking.top:8082\/Sami-TV\/video.m3u8?token=Sami-TV",
-        "url": "https:\/\/bdix.ottking.top:8082\/Sami-TV\/video.m3u8?token=Sami-TV"
+        "url": "https:\/\/bdix.ottking.top:8082\/Sami-TV\/video.m3u8?token=Sami-TV",
+        "stream_link": "https:\/\/bdix.ottking.top:8082\/Sami-TV\/video.m3u8?token=Sami-TV"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "http:\/\/103.238.115.159:8080\/samitv\/index.m3u8",
         "url": "http:\/\/103.238.115.159:8080\/samitv\/index.m3u8",
+        "stream_link": "http:\/\/103.238.115.159:8080\/samitv\/index.m3u8",
         "user_agent": "DevM3U-Player"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "https:\/\/bdix.ottking.top:8082\/Sami-TV\/video.m3u8?token=Sami-TV",
-        "url": "https:\/\/bdix.ottking.top:8082\/Sami-TV\/video.m3u8?token=Sami-TV"
+        "url": "https:\/\/bdix.ottking.top:8082\/Sami-TV\/video.m3u8?token=Sami-TV",
+        "stream_link": "https:\/\/bdix.ottking.top:8082\/Sami-TV\/video.m3u8?token=Sami-TV"
       }
     ],
     "server1": "https:\/\/bdix.ottking.top:8082\/Sami-TV-Web\/index.m3u8",
