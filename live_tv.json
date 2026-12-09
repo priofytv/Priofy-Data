@@ -3142,20 +3142,46 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "https:\/\/srknowapp.ncare.live\/srktvhlswodrm\/srktv.stream\/playlist.m3u8",
-        "stream_link": "https:\/\/srknowapp.ncare.live\/srktvhlswodrm\/srktv.stream\/playlist.m3u8"
+        "stream_link": "https:\/\/srktv.net\/srktvhls\/cdnlive_srktv.m3u8",
+        "url": "https:\/\/srktv.net\/srktvhls\/cdnlive_srktv.m3u8"
+      },
+      {
+        "name": "Server 2",
+        "display_name": "Server 2",
+        "stream_link": "https:\/\/srknowapp.ncare.live\/srktvhlswodrm\/srktv.stream\/playlist.m3u8",
+        "url": "https:\/\/srknowapp.ncare.live\/srktvhlswodrm\/srktv.stream\/playlist.m3u8"
+      },
+      {
+        "name": "Server 3",
+        "display_name": "Server 3",
+        "stream_link": "https:\/\/srknowapp.ncare.live\/srktvhlswodrm\/srktv.stream\/playlist.m3u8",
+        "url": "https:\/\/srknowapp.ncare.live\/srktvhlswodrm\/srktv.stream\/playlist.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "https:\/\/srknowapp.ncare.live\/srktvhlswodrm\/srktv.stream\/playlist.m3u8",
-        "stream_link": "https:\/\/srknowapp.ncare.live\/srktvhlswodrm\/srktv.stream\/playlist.m3u8"
+        "stream_link": "https:\/\/srktv.net\/srktvhls\/cdnlive_srktv.m3u8",
+        "url": "https:\/\/srktv.net\/srktvhls\/cdnlive_srktv.m3u8"
+      },
+      {
+        "name": "Server 2",
+        "display_name": "Server 2",
+        "stream_link": "https:\/\/srknowapp.ncare.live\/srktvhlswodrm\/srktv.stream\/playlist.m3u8",
+        "url": "https:\/\/srknowapp.ncare.live\/srktvhlswodrm\/srktv.stream\/playlist.m3u8"
+      },
+      {
+        "name": "Server 3",
+        "display_name": "Server 3",
+        "stream_link": "https:\/\/srknowapp.ncare.live\/srktvhlswodrm\/srktv.stream\/playlist.m3u8",
+        "url": "https:\/\/srknowapp.ncare.live\/srktvhlswodrm\/srktv.stream\/playlist.m3u8"
       }
     ],
-    "server1": "https:\/\/srknowapp.ncare.live\/srktvhlswodrm\/srktv.stream\/playlist.m3u8",
-    "url": "https:\/\/srknowapp.ncare.live\/srktvhlswodrm\/srktv.stream\/playlist.m3u8"
+    "url": "https:\/\/srktv.net\/srktvhls\/cdnlive_srktv.m3u8",
+    "server1": "https:\/\/srktv.net\/srktvhls\/cdnlive_srktv.m3u8",
+    "server2": "https:\/\/srknowapp.ncare.live\/srktvhlswodrm\/srktv.stream\/playlist.m3u8",
+    "server3": "https:\/\/srknowapp.ncare.live\/srktvhlswodrm\/srktv.stream\/playlist.m3u8"
   },
   {
     "id": "44",
