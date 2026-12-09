@@ -3216,88 +3216,88 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/tvsen5.aynaott.com\/Tndtrtnudrnurtmu\/index.m3u8",
-        "url": "https:\/\/tvsen5.aynaott.com\/Tndtrtnudrnurtmu\/index.m3u8"
+        "url": "https:\/\/tvsen5.aynaott.com\/Tndtrtnudrnurtmu\/index.m3u8",
+        "stream_link": "https:\/\/tvsen5.aynaott.com\/Tndtrtnudrnurtmu\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjklkk\/index.m3u8",
-        "url": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjklkk\/index.m3u8"
+        "url": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjklkk\/index.m3u8",
+        "stream_link": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjklkk\/index.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "http:\/\/103.16.24.4:8083\/14.m3u8",
-        "url": "http:\/\/103.16.24.4:8083\/14.m3u8"
+        "url": "http:\/\/103.16.24.4:8083\/14.m3u8",
+        "stream_link": "http:\/\/103.16.24.4:8083\/14.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "http:\/\/45.117.61.162\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8",
-        "url": "http:\/\/45.117.61.162\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8"
+        "url": "http:\/\/45.117.61.162\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8",
+        "stream_link": "http:\/\/45.117.61.162\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "stream_link": "https:\/\/flussonic.defineatoz.com\/TSports2\/tracks-v1a1\/mono.m3u8",
-        "url": "https:\/\/flussonic.defineatoz.com\/TSports2\/tracks-v1a1\/mono.m3u8"
+        "url": "https:\/\/flussonic.defineatoz.com\/TSports2\/tracks-v1a1\/mono.m3u8",
+        "stream_link": "https:\/\/flussonic.defineatoz.com\/TSports2\/tracks-v1a1\/mono.m3u8"
       },
       {
         "name": "Server 6",
         "display_name": "Server 6",
-        "stream_link": "http:\/\/103.151.60.162:2122\/play\/a030\/index.m3u8",
-        "url": "http:\/\/103.151.60.162:2122\/play\/a030\/index.m3u8"
+        "url": "http:\/\/103.151.60.162:2122\/play\/a030\/index.m3u8",
+        "stream_link": "http:\/\/103.151.60.162:2122\/play\/a030\/index.m3u8"
       },
       {
         "name": "Server 7",
         "display_name": "Server 7",
-        "stream_link": "http:\/\/livetv.akr4m.com:8080\/bdtv\/restrem\/02.m3u8",
-        "url": "http:\/\/livetv.akr4m.com:8080\/bdtv\/restrem\/02.m3u8"
+        "url": "http:\/\/livetv.akr4m.com:8080\/bdtv\/restrem\/02.m3u8",
+        "stream_link": "http:\/\/livetv.akr4m.com:8080\/bdtv\/restrem\/02.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/tvsen5.aynaott.com\/Tndtrtnudrnurtmu\/index.m3u8",
-        "url": "https:\/\/tvsen5.aynaott.com\/Tndtrtnudrnurtmu\/index.m3u8"
+        "url": "https:\/\/tvsen5.aynaott.com\/Tndtrtnudrnurtmu\/index.m3u8",
+        "stream_link": "https:\/\/tvsen5.aynaott.com\/Tndtrtnudrnurtmu\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjklkk\/index.m3u8",
-        "url": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjklkk\/index.m3u8"
+        "url": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjklkk\/index.m3u8",
+        "stream_link": "https:\/\/tvsen5.aynaott.com\/TnMn5kZz8aLmjklkk\/index.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "http:\/\/103.16.24.4:8083\/14.m3u8",
-        "url": "http:\/\/103.16.24.4:8083\/14.m3u8"
+        "url": "http:\/\/103.16.24.4:8083\/14.m3u8",
+        "stream_link": "http:\/\/103.16.24.4:8083\/14.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "http:\/\/45.117.61.162\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8",
-        "url": "http:\/\/45.117.61.162\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8"
+        "url": "http:\/\/45.117.61.162\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8",
+        "stream_link": "http:\/\/45.117.61.162\/01_Tsports_HD\/tracks-v1a1\/mono.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "stream_link": "https:\/\/flussonic.defineatoz.com\/TSports2\/tracks-v1a1\/mono.m3u8",
-        "url": "https:\/\/flussonic.defineatoz.com\/TSports2\/tracks-v1a1\/mono.m3u8"
+        "url": "https:\/\/flussonic.defineatoz.com\/TSports2\/tracks-v1a1\/mono.m3u8",
+        "stream_link": "https:\/\/flussonic.defineatoz.com\/TSports2\/tracks-v1a1\/mono.m3u8"
       },
       {
         "name": "Server 6",
         "display_name": "Server 6",
-        "stream_link": "http:\/\/103.151.60.162:2122\/play\/a030\/index.m3u8",
-        "url": "http:\/\/103.151.60.162:2122\/play\/a030\/index.m3u8"
+        "url": "http:\/\/103.151.60.162:2122\/play\/a030\/index.m3u8",
+        "stream_link": "http:\/\/103.151.60.162:2122\/play\/a030\/index.m3u8"
       },
       {
         "name": "Server 7",
         "display_name": "Server 7",
-        "stream_link": "http:\/\/livetv.akr4m.com:8080\/bdtv\/restrem\/02.m3u8",
-        "url": "http:\/\/livetv.akr4m.com:8080\/bdtv\/restrem\/02.m3u8"
+        "url": "http:\/\/livetv.akr4m.com:8080\/bdtv\/restrem\/02.m3u8",
+        "stream_link": "http:\/\/livetv.akr4m.com:8080\/bdtv\/restrem\/02.m3u8"
       }
     ],
     "url": "https:\/\/tvsen5.aynaott.com\/Tndtrtnudrnurtmu\/index.m3u8",
@@ -3381,88 +3381,88 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "http:\/\/103.16.24.4:8083\/4.m3u8",
-        "url": "http:\/\/103.16.24.4:8083\/4.m3u8"
+        "url": "http:\/\/103.16.24.4:8083\/4.m3u8",
+        "stream_link": "http:\/\/103.16.24.4:8083\/4.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/live.msnetworks.net\/ptv-sports\/master.m3u8",
-        "url": "https:\/\/live.msnetworks.net\/ptv-sports\/master.m3u8"
+        "url": "https:\/\/live.msnetworks.net\/ptv-sports\/master.m3u8",
+        "stream_link": "https:\/\/live.msnetworks.net\/ptv-sports\/master.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "http:\/\/103.135.253.32:8080\/PTV-SPORTS\/index.m3u8",
-        "url": "http:\/\/103.135.253.32:8080\/PTV-SPORTS\/index.m3u8"
+        "url": "http:\/\/103.135.253.32:8080\/PTV-SPORTS\/index.m3u8",
+        "stream_link": "http:\/\/103.135.253.32:8080\/PTV-SPORTS\/index.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "http:\/\/103.135.253.32:8080\/PTV-SPORTS\/tracks-v1a1\/mono.m3u8",
-        "url": "http:\/\/103.135.253.32:8080\/PTV-SPORTS\/tracks-v1a1\/mono.m3u8"
+        "url": "http:\/\/103.135.253.32:8080\/PTV-SPORTS\/tracks-v1a1\/mono.m3u8",
+        "stream_link": "http:\/\/103.135.253.32:8080\/PTV-SPORTS\/tracks-v1a1\/mono.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "stream_link": "https:\/\/tvsen7.aynascope.net\/zY3hJ7pQ2vM5gD8s\/tracks-v1a1\/mono.ts.m3u8",
-        "url": "https:\/\/tvsen7.aynascope.net\/zY3hJ7pQ2vM5gD8s\/tracks-v1a1\/mono.ts.m3u8"
+        "url": "https:\/\/tvsen7.aynascope.net\/zY3hJ7pQ2vM5gD8s\/tracks-v1a1\/mono.ts.m3u8",
+        "stream_link": "https:\/\/tvsen7.aynascope.net\/zY3hJ7pQ2vM5gD8s\/tracks-v1a1\/mono.ts.m3u8"
       },
       {
         "name": "Server 6",
         "display_name": "Server 6",
-        "stream_link": "https:\/\/flussonic.defineatoz.com\/PTV\/index.m3u8",
-        "url": "https:\/\/flussonic.defineatoz.com\/PTV\/index.m3u8"
+        "url": "https:\/\/flussonic.defineatoz.com\/PTV\/index.m3u8",
+        "stream_link": "https:\/\/flussonic.defineatoz.com\/PTV\/index.m3u8"
       },
       {
         "name": "Server 7",
         "display_name": "Server 7",
-        "stream_link": "http:\/\/premiumtvs.space:80\/live\/samsung2861\/manager5554\/89.ts",
-        "url": "http:\/\/premiumtvs.space:80\/live\/samsung2861\/manager5554\/89.ts"
+        "url": "http:\/\/premiumtvs.space:80\/live\/samsung2861\/manager5554\/89.ts",
+        "stream_link": "http:\/\/premiumtvs.space:80\/live\/samsung2861\/manager5554\/89.ts"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "http:\/\/103.16.24.4:8083\/4.m3u8",
-        "url": "http:\/\/103.16.24.4:8083\/4.m3u8"
+        "url": "http:\/\/103.16.24.4:8083\/4.m3u8",
+        "stream_link": "http:\/\/103.16.24.4:8083\/4.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/live.msnetworks.net\/ptv-sports\/master.m3u8",
-        "url": "https:\/\/live.msnetworks.net\/ptv-sports\/master.m3u8"
+        "url": "https:\/\/live.msnetworks.net\/ptv-sports\/master.m3u8",
+        "stream_link": "https:\/\/live.msnetworks.net\/ptv-sports\/master.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "http:\/\/103.135.253.32:8080\/PTV-SPORTS\/index.m3u8",
-        "url": "http:\/\/103.135.253.32:8080\/PTV-SPORTS\/index.m3u8"
+        "url": "http:\/\/103.135.253.32:8080\/PTV-SPORTS\/index.m3u8",
+        "stream_link": "http:\/\/103.135.253.32:8080\/PTV-SPORTS\/index.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "http:\/\/103.135.253.32:8080\/PTV-SPORTS\/tracks-v1a1\/mono.m3u8",
-        "url": "http:\/\/103.135.253.32:8080\/PTV-SPORTS\/tracks-v1a1\/mono.m3u8"
+        "url": "http:\/\/103.135.253.32:8080\/PTV-SPORTS\/tracks-v1a1\/mono.m3u8",
+        "stream_link": "http:\/\/103.135.253.32:8080\/PTV-SPORTS\/tracks-v1a1\/mono.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "stream_link": "https:\/\/tvsen7.aynascope.net\/zY3hJ7pQ2vM5gD8s\/tracks-v1a1\/mono.ts.m3u8",
-        "url": "https:\/\/tvsen7.aynascope.net\/zY3hJ7pQ2vM5gD8s\/tracks-v1a1\/mono.ts.m3u8"
+        "url": "https:\/\/tvsen7.aynascope.net\/zY3hJ7pQ2vM5gD8s\/tracks-v1a1\/mono.ts.m3u8",
+        "stream_link": "https:\/\/tvsen7.aynascope.net\/zY3hJ7pQ2vM5gD8s\/tracks-v1a1\/mono.ts.m3u8"
       },
       {
         "name": "Server 6",
         "display_name": "Server 6",
-        "stream_link": "https:\/\/flussonic.defineatoz.com\/PTV\/index.m3u8",
-        "url": "https:\/\/flussonic.defineatoz.com\/PTV\/index.m3u8"
+        "url": "https:\/\/flussonic.defineatoz.com\/PTV\/index.m3u8",
+        "stream_link": "https:\/\/flussonic.defineatoz.com\/PTV\/index.m3u8"
       },
       {
         "name": "Server 7",
         "display_name": "Server 7",
-        "stream_link": "http:\/\/premiumtvs.space:80\/live\/samsung2861\/manager5554\/89.ts",
-        "url": "http:\/\/premiumtvs.space:80\/live\/samsung2861\/manager5554\/89.ts"
+        "url": "http:\/\/premiumtvs.space:80\/live\/samsung2861\/manager5554\/89.ts",
+        "stream_link": "http:\/\/premiumtvs.space:80\/live\/samsung2861\/manager5554\/89.ts"
       }
     ],
     "url": "http:\/\/103.16.24.4:8083\/4.m3u8",
@@ -3483,64 +3483,64 @@
       {
         "name": "Willow TV",
         "display_name": "Willow TV",
-        "stream_link": "https:\/\/warm-caverns-48629-92fab798385f.herokuapp.com\/https:\/\/d36r8jifhgsk5j.cloudfront.net\/Willow_TV540p.m3u8",
-        "url": "https:\/\/warm-caverns-48629-92fab798385f.herokuapp.com\/https:\/\/d36r8jifhgsk5j.cloudfront.net\/Willow_TV540p.m3u8"
+        "url": "https:\/\/warm-caverns-48629-92fab798385f.herokuapp.com\/https:\/\/d36r8jifhgsk5j.cloudfront.net\/Willow_TV540p.m3u8",
+        "stream_link": "https:\/\/warm-caverns-48629-92fab798385f.herokuapp.com\/https:\/\/d36r8jifhgsk5j.cloudfront.net\/Willow_TV540p.m3u8"
       },
       {
         "name": "Willow",
         "display_name": "Willow",
-        "stream_link": "https:\/\/d36r8jifhgsk5j.cloudfront.net\/Willow_TV540p.m3u8",
-        "url": "https:\/\/d36r8jifhgsk5j.cloudfront.net\/Willow_TV540p.m3u8"
+        "url": "https:\/\/d36r8jifhgsk5j.cloudfront.net\/Willow_TV540p.m3u8",
+        "stream_link": "https:\/\/d36r8jifhgsk5j.cloudfront.net\/Willow_TV540p.m3u8"
       },
       {
         "name": "Cricbuzz",
         "display_name": "Cricbuzz",
-        "stream_link": "https:\/\/tvsen7.aynaott.com\/rEBp38Ax\/index.m3u8",
-        "url": "https:\/\/tvsen7.aynaott.com\/rEBp38Ax\/index.m3u8"
+        "url": "https:\/\/tvsen7.aynaott.com\/rEBp38Ax\/index.m3u8",
+        "stream_link": "https:\/\/tvsen7.aynaott.com\/rEBp38Ax\/index.m3u8"
       },
       {
         "name": "Cricbuzz",
         "display_name": "Cricbuzz",
-        "stream_link": "http:\/\/premiumtvs.space:80\/live\/samsung2861\/manager5554\/23943.ts",
-        "url": "http:\/\/premiumtvs.space:80\/live\/samsung2861\/manager5554\/23943.ts"
+        "url": "http:\/\/premiumtvs.space:80\/live\/samsung2861\/manager5554\/23943.ts",
+        "stream_link": "http:\/\/premiumtvs.space:80\/live\/samsung2861\/manager5554\/23943.ts"
       },
       {
         "name": "Cricbuzz",
         "display_name": "Cricbuzz",
-        "stream_link": "https:\/\/streamhub.dhruvpatil681.workers.dev\/2026.m3u8",
-        "url": "https:\/\/streamhub.dhruvpatil681.workers.dev\/2026.m3u8"
+        "url": "https:\/\/streamhub.dhruvpatil681.workers.dev\/2026.m3u8",
+        "stream_link": "https:\/\/streamhub.dhruvpatil681.workers.dev\/2026.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Willow TV",
         "display_name": "Willow TV",
-        "stream_link": "https:\/\/warm-caverns-48629-92fab798385f.herokuapp.com\/https:\/\/d36r8jifhgsk5j.cloudfront.net\/Willow_TV540p.m3u8",
-        "url": "https:\/\/warm-caverns-48629-92fab798385f.herokuapp.com\/https:\/\/d36r8jifhgsk5j.cloudfront.net\/Willow_TV540p.m3u8"
+        "url": "https:\/\/warm-caverns-48629-92fab798385f.herokuapp.com\/https:\/\/d36r8jifhgsk5j.cloudfront.net\/Willow_TV540p.m3u8",
+        "stream_link": "https:\/\/warm-caverns-48629-92fab798385f.herokuapp.com\/https:\/\/d36r8jifhgsk5j.cloudfront.net\/Willow_TV540p.m3u8"
       },
       {
         "name": "Willow",
         "display_name": "Willow",
-        "stream_link": "https:\/\/d36r8jifhgsk5j.cloudfront.net\/Willow_TV540p.m3u8",
-        "url": "https:\/\/d36r8jifhgsk5j.cloudfront.net\/Willow_TV540p.m3u8"
+        "url": "https:\/\/d36r8jifhgsk5j.cloudfront.net\/Willow_TV540p.m3u8",
+        "stream_link": "https:\/\/d36r8jifhgsk5j.cloudfront.net\/Willow_TV540p.m3u8"
       },
       {
         "name": "Cricbuzz",
         "display_name": "Cricbuzz",
-        "stream_link": "https:\/\/tvsen7.aynaott.com\/rEBp38Ax\/index.m3u8",
-        "url": "https:\/\/tvsen7.aynaott.com\/rEBp38Ax\/index.m3u8"
+        "url": "https:\/\/tvsen7.aynaott.com\/rEBp38Ax\/index.m3u8",
+        "stream_link": "https:\/\/tvsen7.aynaott.com\/rEBp38Ax\/index.m3u8"
       },
       {
         "name": "Cricbuzz",
         "display_name": "Cricbuzz",
-        "stream_link": "http:\/\/premiumtvs.space:80\/live\/samsung2861\/manager5554\/23943.ts",
-        "url": "http:\/\/premiumtvs.space:80\/live\/samsung2861\/manager5554\/23943.ts"
+        "url": "http:\/\/premiumtvs.space:80\/live\/samsung2861\/manager5554\/23943.ts",
+        "stream_link": "http:\/\/premiumtvs.space:80\/live\/samsung2861\/manager5554\/23943.ts"
       },
       {
         "name": "Cricbuzz",
         "display_name": "Cricbuzz",
-        "stream_link": "https:\/\/streamhub.dhruvpatil681.workers.dev\/2026.m3u8",
-        "url": "https:\/\/streamhub.dhruvpatil681.workers.dev\/2026.m3u8"
+        "url": "https:\/\/streamhub.dhruvpatil681.workers.dev\/2026.m3u8",
+        "stream_link": "https:\/\/streamhub.dhruvpatil681.workers.dev\/2026.m3u8"
       }
     ],
     "url": "https:\/\/warm-caverns-48629-92fab798385f.herokuapp.com\/https:\/\/d36r8jifhgsk5j.cloudfront.net\/Willow_TV540p.m3u8",
@@ -4598,116 +4598,116 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_m4fb8dz2wp6kr9s.m3u8",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_m4fb8dz2wp6kr9s.m3u8"
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_m4fb8dz2wp6kr9s.m3u8",
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_m4fb8dz2wp6kr9s.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "http:\/\/rgkkw.live:80\/live\/1Aoen7elp5\/IgMJ60tmAa\/151.ts",
-        "url": "http:\/\/rgkkw.live:80\/live\/1Aoen7elp5\/IgMJ60tmAa\/151.ts"
+        "url": "http:\/\/rgkkw.live:80\/live\/1Aoen7elp5\/IgMJ60tmAa\/151.ts",
+        "stream_link": "http:\/\/rgkkw.live:80\/live\/1Aoen7elp5\/IgMJ60tmAa\/151.ts"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_m4fb8dz2wp6kr9s_720\/index.m3u8",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_m4fb8dz2wp6kr9s_720\/index.m3u8"
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_m4fb8dz2wp6kr9s_720\/index.m3u8",
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_m4fb8dz2wp6kr9s_720\/index.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_hd_x9yw3tq7lm1rv5k.m3u8",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_hd_x9yw3tq7lm1rv5k.m3u8"
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_hd_x9yw3tq7lm1rv5k.m3u8",
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_hd_x9yw3tq7lm1rv5k.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "stream_link": "https:\/\/techandeat.online\/sliv\/stream.m3u8?id=10000092",
         "url": "https:\/\/techandeat.online\/sliv\/stream.m3u8?id=10000092",
+        "stream_link": "https:\/\/techandeat.online\/sliv\/stream.m3u8?id=10000092",
         "referer": "https:\/\/techandeat.online"
       },
       {
         "name": "Server 6",
         "display_name": "Server 6",
-        "stream_link": "https:\/\/techandeat.online\/sliv\/stream.m3u8?id=1000009249",
         "url": "https:\/\/techandeat.online\/sliv\/stream.m3u8?id=1000009249",
+        "stream_link": "https:\/\/techandeat.online\/sliv\/stream.m3u8?id=1000009249",
         "referer": "https:\/\/techandeat.online"
       },
       {
         "name": "Server 7",
         "display_name": "Server 7",
-        "stream_link": "http:\/\/stream.ottplus.live\/live\/sony_max_sd_abr\/live\/sony_max_sd_720\/index.m3u8",
-        "url": "http:\/\/stream.ottplus.live\/live\/sony_max_sd_abr\/live\/sony_max_sd_720\/index.m3u8"
+        "url": "http:\/\/stream.ottplus.live\/live\/sony_max_sd_abr\/live\/sony_max_sd_720\/index.m3u8",
+        "stream_link": "http:\/\/stream.ottplus.live\/live\/sony_max_sd_abr\/live\/sony_max_sd_720\/index.m3u8"
       },
       {
         "name": "Server 8",
         "display_name": "Server 8",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/max_hd_abr\/index.m3u8",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/max_hd_abr\/index.m3u8"
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/max_hd_abr\/index.m3u8",
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/max_hd_abr\/index.m3u8"
       },
       {
         "name": "Server 9",
         "display_name": "Server 9",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/sony_max_sd_abr\/index.m3u8",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/sony_max_sd_abr\/index.m3u8"
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/sony_max_sd_abr\/index.m3u8",
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/sony_max_sd_abr\/index.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_m4fb8dz2wp6kr9s.m3u8",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_m4fb8dz2wp6kr9s.m3u8"
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_m4fb8dz2wp6kr9s.m3u8",
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_m4fb8dz2wp6kr9s.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "http:\/\/rgkkw.live:80\/live\/1Aoen7elp5\/IgMJ60tmAa\/151.ts",
-        "url": "http:\/\/rgkkw.live:80\/live\/1Aoen7elp5\/IgMJ60tmAa\/151.ts"
+        "url": "http:\/\/rgkkw.live:80\/live\/1Aoen7elp5\/IgMJ60tmAa\/151.ts",
+        "stream_link": "http:\/\/rgkkw.live:80\/live\/1Aoen7elp5\/IgMJ60tmAa\/151.ts"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_m4fb8dz2wp6kr9s_720\/index.m3u8",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_m4fb8dz2wp6kr9s_720\/index.m3u8"
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_m4fb8dz2wp6kr9s_720\/index.m3u8",
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_m4fb8dz2wp6kr9s_720\/index.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_hd_x9yw3tq7lm1rv5k.m3u8",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_hd_x9yw3tq7lm1rv5k.m3u8"
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_hd_x9yw3tq7lm1rv5k.m3u8",
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_hd_x9yw3tq7lm1rv5k.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "stream_link": "https:\/\/techandeat.online\/sliv\/stream.m3u8?id=10000092",
         "url": "https:\/\/techandeat.online\/sliv\/stream.m3u8?id=10000092",
+        "stream_link": "https:\/\/techandeat.online\/sliv\/stream.m3u8?id=10000092",
         "referer": "https:\/\/techandeat.online"
       },
       {
         "name": "Server 6",
         "display_name": "Server 6",
-        "stream_link": "https:\/\/techandeat.online\/sliv\/stream.m3u8?id=1000009249",
         "url": "https:\/\/techandeat.online\/sliv\/stream.m3u8?id=1000009249",
+        "stream_link": "https:\/\/techandeat.online\/sliv\/stream.m3u8?id=1000009249",
         "referer": "https:\/\/techandeat.online"
       },
       {
         "name": "Server 7",
         "display_name": "Server 7",
-        "stream_link": "http:\/\/stream.ottplus.live\/live\/sony_max_sd_abr\/live\/sony_max_sd_720\/index.m3u8",
-        "url": "http:\/\/stream.ottplus.live\/live\/sony_max_sd_abr\/live\/sony_max_sd_720\/index.m3u8"
+        "url": "http:\/\/stream.ottplus.live\/live\/sony_max_sd_abr\/live\/sony_max_sd_720\/index.m3u8",
+        "stream_link": "http:\/\/stream.ottplus.live\/live\/sony_max_sd_abr\/live\/sony_max_sd_720\/index.m3u8"
       },
       {
         "name": "Server 8",
         "display_name": "Server 8",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/max_hd_abr\/index.m3u8",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/max_hd_abr\/index.m3u8"
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/max_hd_abr\/index.m3u8",
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/max_hd_abr\/index.m3u8"
       },
       {
         "name": "Server 9",
         "display_name": "Server 9",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/sony_max_sd_abr\/index.m3u8",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/sony_max_sd_abr\/index.m3u8"
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/sony_max_sd_abr\/index.m3u8",
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/sony_max_sd_abr\/index.m3u8"
       }
     ],
     "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/set_max_m4fb8dz2wp6kr9s.m3u8",
@@ -4805,27 +4805,27 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/toffee-obiramtv.emonsa4.workers.dev\/pictures-hd.m3u8",
         "url": "https:\/\/toffee-obiramtv.emonsa4.workers.dev\/pictures-hd.m3u8",
+        "stream_link": "https:\/\/toffee-obiramtv.emonsa4.workers.dev\/pictures-hd.m3u8",
         "referer": "https:\/\/obiramtvlive.pages.dev\/"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/stream.ottplus.live\/live\/and_picture_hd_abr\/live\/and_picture_hd_720\/index.m3u8",
-        "url": "https:\/\/stream.ottplus.live\/live\/and_picture_hd_abr\/live\/and_picture_hd_720\/index.m3u8"
+        "url": "https:\/\/stream.ottplus.live\/live\/and_picture_hd_abr\/live\/and_picture_hd_720\/index.m3u8",
+        "stream_link": "https:\/\/stream.ottplus.live\/live\/and_picture_hd_abr\/live\/and_picture_hd_720\/index.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "https:\/\/cdn.toffeemovie.workers.dev\/live\/andpicture_hd.m3u8",
-        "url": "https:\/\/cdn.toffeemovie.workers.dev\/live\/andpicture_hd.m3u8"
+        "url": "https:\/\/cdn.toffeemovie.workers.dev\/live\/andpicture_hd.m3u8",
+        "stream_link": "https:\/\/cdn.toffeemovie.workers.dev\/live\/andpicture_hd.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/pictures_hd\/index.m3u8",
         "url": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/pictures_hd\/index.m3u8",
+        "stream_link": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/pictures_hd\/index.m3u8",
         "referer": "https:\/\/toffeelive.com\/"
       }
     ],
@@ -4833,27 +4833,27 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/toffee-obiramtv.emonsa4.workers.dev\/pictures-hd.m3u8",
         "url": "https:\/\/toffee-obiramtv.emonsa4.workers.dev\/pictures-hd.m3u8",
+        "stream_link": "https:\/\/toffee-obiramtv.emonsa4.workers.dev\/pictures-hd.m3u8",
         "referer": "https:\/\/obiramtvlive.pages.dev\/"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/stream.ottplus.live\/live\/and_picture_hd_abr\/live\/and_picture_hd_720\/index.m3u8",
-        "url": "https:\/\/stream.ottplus.live\/live\/and_picture_hd_abr\/live\/and_picture_hd_720\/index.m3u8"
+        "url": "https:\/\/stream.ottplus.live\/live\/and_picture_hd_abr\/live\/and_picture_hd_720\/index.m3u8",
+        "stream_link": "https:\/\/stream.ottplus.live\/live\/and_picture_hd_abr\/live\/and_picture_hd_720\/index.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "https:\/\/cdn.toffeemovie.workers.dev\/live\/andpicture_hd.m3u8",
-        "url": "https:\/\/cdn.toffeemovie.workers.dev\/live\/andpicture_hd.m3u8"
+        "url": "https:\/\/cdn.toffeemovie.workers.dev\/live\/andpicture_hd.m3u8",
+        "stream_link": "https:\/\/cdn.toffeemovie.workers.dev\/live\/andpicture_hd.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/pictures_hd\/index.m3u8",
         "url": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/pictures_hd\/index.m3u8",
+        "stream_link": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/pictures_hd\/index.m3u8",
         "referer": "https:\/\/toffeelive.com\/"
       }
     ],
@@ -4872,64 +4872,64 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/j6nfugukcl.gpcdn.net\/tile_5\/master.m3u8",
-        "url": "https:\/\/j6nfugukcl.gpcdn.net\/tile_5\/master.m3u8"
+        "url": "https:\/\/j6nfugukcl.gpcdn.net\/tile_5\/master.m3u8",
+        "stream_link": "https:\/\/j6nfugukcl.gpcdn.net\/tile_5\/master.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/raw.githubusercontent.com\/amazeyourself\/adaptive-streams\/refs\/heads\/main\/streams\/sg\/YuppTV\/ZeeCinemaAPAC.m3u8",
-        "url": "https:\/\/raw.githubusercontent.com\/amazeyourself\/adaptive-streams\/refs\/heads\/main\/streams\/sg\/YuppTV\/ZeeCinemaAPAC.m3u8"
+        "url": "https:\/\/raw.githubusercontent.com\/amazeyourself\/adaptive-streams\/refs\/heads\/main\/streams\/sg\/YuppTV\/ZeeCinemaAPAC.m3u8",
+        "stream_link": "https:\/\/raw.githubusercontent.com\/amazeyourself\/adaptive-streams\/refs\/heads\/main\/streams\/sg\/YuppTV\/ZeeCinemaAPAC.m3u8"
       },
       {
         "name": "HD",
         "display_name": "HD",
-        "stream_link": "https:\/\/stream.ottplus.live\/live\/zee_cinema_hd_abr\/live\/zee_cinema_hd_720\/index.m3u8",
-        "url": "https:\/\/stream.ottplus.live\/live\/zee_cinema_hd_abr\/live\/zee_cinema_hd_720\/index.m3u8"
+        "url": "https:\/\/stream.ottplus.live\/live\/zee_cinema_hd_abr\/live\/zee_cinema_hd_720\/index.m3u8",
+        "stream_link": "https:\/\/stream.ottplus.live\/live\/zee_cinema_hd_abr\/live\/zee_cinema_hd_720\/index.m3u8"
       },
       {
         "name": "HD BD",
         "display_name": "HD BD",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/zee_cinema_hd_abr\/index.m3u8",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/zee_cinema_hd_abr\/index.m3u8"
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/zee_cinema_hd_abr\/index.m3u8",
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/zee_cinema_hd_abr\/index.m3u8"
       },
       {
         "name": "SD",
         "display_name": "SD",
-        "stream_link": "https:\/\/d1g8wgjurz8via.cloudfront.net\/bpk-tv\/NGCHD\/default\/NGCHD.m3u8",
-        "url": "https:\/\/d1g8wgjurz8via.cloudfront.net\/bpk-tv\/NGCHD\/default\/NGCHD.m3u8"
+        "url": "https:\/\/d1g8wgjurz8via.cloudfront.net\/bpk-tv\/NGCHD\/default\/NGCHD.m3u8",
+        "stream_link": "https:\/\/d1g8wgjurz8via.cloudfront.net\/bpk-tv\/NGCHD\/default\/NGCHD.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/j6nfugukcl.gpcdn.net\/tile_5\/master.m3u8",
-        "url": "https:\/\/j6nfugukcl.gpcdn.net\/tile_5\/master.m3u8"
+        "url": "https:\/\/j6nfugukcl.gpcdn.net\/tile_5\/master.m3u8",
+        "stream_link": "https:\/\/j6nfugukcl.gpcdn.net\/tile_5\/master.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/raw.githubusercontent.com\/amazeyourself\/adaptive-streams\/refs\/heads\/main\/streams\/sg\/YuppTV\/ZeeCinemaAPAC.m3u8",
-        "url": "https:\/\/raw.githubusercontent.com\/amazeyourself\/adaptive-streams\/refs\/heads\/main\/streams\/sg\/YuppTV\/ZeeCinemaAPAC.m3u8"
+        "url": "https:\/\/raw.githubusercontent.com\/amazeyourself\/adaptive-streams\/refs\/heads\/main\/streams\/sg\/YuppTV\/ZeeCinemaAPAC.m3u8",
+        "stream_link": "https:\/\/raw.githubusercontent.com\/amazeyourself\/adaptive-streams\/refs\/heads\/main\/streams\/sg\/YuppTV\/ZeeCinemaAPAC.m3u8"
       },
       {
         "name": "HD",
         "display_name": "HD",
-        "stream_link": "https:\/\/stream.ottplus.live\/live\/zee_cinema_hd_abr\/live\/zee_cinema_hd_720\/index.m3u8",
-        "url": "https:\/\/stream.ottplus.live\/live\/zee_cinema_hd_abr\/live\/zee_cinema_hd_720\/index.m3u8"
+        "url": "https:\/\/stream.ottplus.live\/live\/zee_cinema_hd_abr\/live\/zee_cinema_hd_720\/index.m3u8",
+        "stream_link": "https:\/\/stream.ottplus.live\/live\/zee_cinema_hd_abr\/live\/zee_cinema_hd_720\/index.m3u8"
       },
       {
         "name": "HD BD",
         "display_name": "HD BD",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/zee_cinema_hd_abr\/index.m3u8",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/zee_cinema_hd_abr\/index.m3u8"
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/zee_cinema_hd_abr\/index.m3u8",
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/zee_cinema_hd_abr\/index.m3u8"
       },
       {
         "name": "SD",
         "display_name": "SD",
-        "stream_link": "https:\/\/d1g8wgjurz8via.cloudfront.net\/bpk-tv\/NGCHD\/default\/NGCHD.m3u8",
-        "url": "https:\/\/d1g8wgjurz8via.cloudfront.net\/bpk-tv\/NGCHD\/default\/NGCHD.m3u8"
+        "url": "https:\/\/d1g8wgjurz8via.cloudfront.net\/bpk-tv\/NGCHD\/default\/NGCHD.m3u8",
+        "stream_link": "https:\/\/d1g8wgjurz8via.cloudfront.net\/bpk-tv\/NGCHD\/default\/NGCHD.m3u8"
       }
     ],
     "url": "https:\/\/j6nfugukcl.gpcdn.net\/tile_5\/master.m3u8",
@@ -4948,100 +4948,100 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/fta.ektv.in\/live\/44\/44_0.m3u8",
-        "url": "https:\/\/fta.ektv.in\/live\/44\/44_0.m3u8"
+        "url": "https:\/\/fta.ektv.in\/live\/44\/44_0.m3u8",
+        "stream_link": "https:\/\/fta.ektv.in\/live\/44\/44_0.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/mumt06.tangotv.in\/qYyB8fXVB4UKADAK\/index.m3u8",
-        "url": "https:\/\/mumt06.tangotv.in\/qYyB8fXVB4UKADAK\/index.m3u8"
+        "url": "https:\/\/mumt06.tangotv.in\/qYyB8fXVB4UKADAK\/index.m3u8",
+        "stream_link": "https:\/\/mumt06.tangotv.in\/qYyB8fXVB4UKADAK\/index.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "https:\/\/streams.tangotv.in\/B4UKADAK\/ORIGIN\/index.m3u8",
-        "url": "https:\/\/streams.tangotv.in\/B4UKADAK\/ORIGIN\/index.m3u8"
+        "url": "https:\/\/streams.tangotv.in\/B4UKADAK\/ORIGIN\/index.m3u8",
+        "stream_link": "https:\/\/streams.tangotv.in\/B4UKADAK\/ORIGIN\/index.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "https:\/\/cdn.pishow.tv\/ott\/live\/227\/master.m3u8",
-        "url": "https:\/\/cdn.pishow.tv\/ott\/live\/227\/master.m3u8"
+        "url": "https:\/\/cdn.pishow.tv\/ott\/live\/227\/master.m3u8",
+        "stream_link": "https:\/\/cdn.pishow.tv\/ott\/live\/227\/master.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "stream_link": "https:\/\/amg00877-b4unew-amg00877c4-xiaomi-in-5473.playouts.now.amagi.tv\/playlist.m3u8",
-        "url": "https:\/\/amg00877-b4unew-amg00877c4-xiaomi-in-5473.playouts.now.amagi.tv\/playlist.m3u8"
+        "url": "https:\/\/amg00877-b4unew-amg00877c4-xiaomi-in-5473.playouts.now.amagi.tv\/playlist.m3u8",
+        "stream_link": "https:\/\/amg00877-b4unew-amg00877c4-xiaomi-in-5473.playouts.now.amagi.tv\/playlist.m3u8"
       },
       {
         "name": "Server 6",
         "display_name": "Server 6",
-        "stream_link": "http:\/\/live.balajibroadband.com:3500\/live\/auto\/1450.m3u8",
-        "url": "http:\/\/live.balajibroadband.com:3500\/live\/auto\/1450.m3u8"
+        "url": "http:\/\/live.balajibroadband.com:3500\/live\/auto\/1450.m3u8",
+        "stream_link": "http:\/\/live.balajibroadband.com:3500\/live\/auto\/1450.m3u8"
       },
       {
         "name": "Server 7",
         "display_name": "Server 7",
-        "stream_link": "https:\/\/streams.tangotv.in\/B4UKADAK\/ORIGIN\/index.m3u8",
-        "url": "https:\/\/streams.tangotv.in\/B4UKADAK\/ORIGIN\/index.m3u8"
+        "url": "https:\/\/streams.tangotv.in\/B4UKADAK\/ORIGIN\/index.m3u8",
+        "stream_link": "https:\/\/streams.tangotv.in\/B4UKADAK\/ORIGIN\/index.m3u8"
       },
       {
         "name": "Server 8",
         "display_name": "Server 8",
-        "stream_link": "https:\/\/cdn.pishow.tv\/ott\/live\/227\/master.m3u8",
-        "url": "https:\/\/cdn.pishow.tv\/ott\/live\/227\/master.m3u8"
+        "url": "https:\/\/cdn.pishow.tv\/ott\/live\/227\/master.m3u8",
+        "stream_link": "https:\/\/cdn.pishow.tv\/ott\/live\/227\/master.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/fta.ektv.in\/live\/44\/44_0.m3u8",
-        "url": "https:\/\/fta.ektv.in\/live\/44\/44_0.m3u8"
+        "url": "https:\/\/fta.ektv.in\/live\/44\/44_0.m3u8",
+        "stream_link": "https:\/\/fta.ektv.in\/live\/44\/44_0.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/mumt06.tangotv.in\/qYyB8fXVB4UKADAK\/index.m3u8",
-        "url": "https:\/\/mumt06.tangotv.in\/qYyB8fXVB4UKADAK\/index.m3u8"
+        "url": "https:\/\/mumt06.tangotv.in\/qYyB8fXVB4UKADAK\/index.m3u8",
+        "stream_link": "https:\/\/mumt06.tangotv.in\/qYyB8fXVB4UKADAK\/index.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "https:\/\/streams.tangotv.in\/B4UKADAK\/ORIGIN\/index.m3u8",
-        "url": "https:\/\/streams.tangotv.in\/B4UKADAK\/ORIGIN\/index.m3u8"
+        "url": "https:\/\/streams.tangotv.in\/B4UKADAK\/ORIGIN\/index.m3u8",
+        "stream_link": "https:\/\/streams.tangotv.in\/B4UKADAK\/ORIGIN\/index.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "https:\/\/cdn.pishow.tv\/ott\/live\/227\/master.m3u8",
-        "url": "https:\/\/cdn.pishow.tv\/ott\/live\/227\/master.m3u8"
+        "url": "https:\/\/cdn.pishow.tv\/ott\/live\/227\/master.m3u8",
+        "stream_link": "https:\/\/cdn.pishow.tv\/ott\/live\/227\/master.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "stream_link": "https:\/\/amg00877-b4unew-amg00877c4-xiaomi-in-5473.playouts.now.amagi.tv\/playlist.m3u8",
-        "url": "https:\/\/amg00877-b4unew-amg00877c4-xiaomi-in-5473.playouts.now.amagi.tv\/playlist.m3u8"
+        "url": "https:\/\/amg00877-b4unew-amg00877c4-xiaomi-in-5473.playouts.now.amagi.tv\/playlist.m3u8",
+        "stream_link": "https:\/\/amg00877-b4unew-amg00877c4-xiaomi-in-5473.playouts.now.amagi.tv\/playlist.m3u8"
       },
       {
         "name": "Server 6",
         "display_name": "Server 6",
-        "stream_link": "http:\/\/live.balajibroadband.com:3500\/live\/auto\/1450.m3u8",
-        "url": "http:\/\/live.balajibroadband.com:3500\/live\/auto\/1450.m3u8"
+        "url": "http:\/\/live.balajibroadband.com:3500\/live\/auto\/1450.m3u8",
+        "stream_link": "http:\/\/live.balajibroadband.com:3500\/live\/auto\/1450.m3u8"
       },
       {
         "name": "Server 7",
         "display_name": "Server 7",
-        "stream_link": "https:\/\/streams.tangotv.in\/B4UKADAK\/ORIGIN\/index.m3u8",
-        "url": "https:\/\/streams.tangotv.in\/B4UKADAK\/ORIGIN\/index.m3u8"
+        "url": "https:\/\/streams.tangotv.in\/B4UKADAK\/ORIGIN\/index.m3u8",
+        "stream_link": "https:\/\/streams.tangotv.in\/B4UKADAK\/ORIGIN\/index.m3u8"
       },
       {
         "name": "Server 8",
         "display_name": "Server 8",
-        "stream_link": "https:\/\/cdn.pishow.tv\/ott\/live\/227\/master.m3u8",
-        "url": "https:\/\/cdn.pishow.tv\/ott\/live\/227\/master.m3u8"
+        "url": "https:\/\/cdn.pishow.tv\/ott\/live\/227\/master.m3u8",
+        "stream_link": "https:\/\/cdn.pishow.tv\/ott\/live\/227\/master.m3u8"
       }
     ],
     "url": "https:\/\/fta.ektv.in\/live\/44\/44_0.m3u8",
@@ -5482,40 +5482,40 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/fta.ektv.in\/live\/43\/43_0.m3u8",
-        "url": "https:\/\/fta.ektv.in\/live\/43\/43_0.m3u8"
+        "url": "https:\/\/fta.ektv.in\/live\/43\/43_0.m3u8",
+        "stream_link": "https:\/\/fta.ektv.in\/live\/43\/43_0.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/cdn.pishow.tv\/ott\/live\/419\/master.m3u8",
-        "url": "https:\/\/cdn.pishow.tv\/ott\/live\/419\/master.m3u8"
+        "url": "https:\/\/cdn.pishow.tv\/ott\/live\/419\/master.m3u8",
+        "stream_link": "https:\/\/cdn.pishow.tv\/ott\/live\/419\/master.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "https:\/\/amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv\/playlist.m3u8",
-        "url": "https:\/\/amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv\/playlist.m3u8"
+        "url": "https:\/\/amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv\/playlist.m3u8",
+        "stream_link": "https:\/\/amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv\/playlist.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/fta.ektv.in\/live\/43\/43_0.m3u8",
-        "url": "https:\/\/fta.ektv.in\/live\/43\/43_0.m3u8"
+        "url": "https:\/\/fta.ektv.in\/live\/43\/43_0.m3u8",
+        "stream_link": "https:\/\/fta.ektv.in\/live\/43\/43_0.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/cdn.pishow.tv\/ott\/live\/419\/master.m3u8",
-        "url": "https:\/\/cdn.pishow.tv\/ott\/live\/419\/master.m3u8"
+        "url": "https:\/\/cdn.pishow.tv\/ott\/live\/419\/master.m3u8",
+        "stream_link": "https:\/\/cdn.pishow.tv\/ott\/live\/419\/master.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "https:\/\/amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv\/playlist.m3u8",
-        "url": "https:\/\/amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv\/playlist.m3u8"
+        "url": "https:\/\/amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv\/playlist.m3u8",
+        "stream_link": "https:\/\/amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv\/playlist.m3u8"
       }
     ],
     "url": "https:\/\/fta.ektv.in\/live\/43\/43_0.m3u8",
@@ -5918,64 +5918,64 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "http:\/\/41.205.93.154\/NICKTOONS\/index.m3u8",
-        "url": "http:\/\/41.205.93.154\/NICKTOONS\/index.m3u8"
+        "url": "http:\/\/41.205.93.154\/NICKTOONS\/index.m3u8",
+        "stream_link": "http:\/\/41.205.93.154\/NICKTOONS\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "http:\/\/stream.mcquack.net\/443\/index.m3u8",
-        "url": "http:\/\/stream.mcquack.net\/443\/index.m3u8"
+        "url": "http:\/\/stream.mcquack.net\/443\/index.m3u8",
+        "stream_link": "http:\/\/stream.mcquack.net\/443\/index.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "https:\/\/stream8.cinerama.uz\/1500\/playlist.m3u8",
-        "url": "https:\/\/stream8.cinerama.uz\/1500\/playlist.m3u8"
+        "url": "https:\/\/stream8.cinerama.uz\/1500\/playlist.m3u8",
+        "stream_link": "https:\/\/stream8.cinerama.uz\/1500\/playlist.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "https:\/\/x1colegal.com\/hls\/stream.m3u8",
-        "url": "https:\/\/x1colegal.com\/hls\/stream.m3u8"
+        "url": "https:\/\/x1colegal.com\/hls\/stream.m3u8",
+        "stream_link": "https:\/\/x1colegal.com\/hls\/stream.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "stream_link": "http:\/\/151.80.18.177:86\/Nickelodeon_FR\/index.m3u8",
-        "url": "http:\/\/151.80.18.177:86\/Nickelodeon_FR\/index.m3u8"
+        "url": "http:\/\/151.80.18.177:86\/Nickelodeon_FR\/index.m3u8",
+        "stream_link": "http:\/\/151.80.18.177:86\/Nickelodeon_FR\/index.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "http:\/\/41.205.93.154\/NICKTOONS\/index.m3u8",
-        "url": "http:\/\/41.205.93.154\/NICKTOONS\/index.m3u8"
+        "url": "http:\/\/41.205.93.154\/NICKTOONS\/index.m3u8",
+        "stream_link": "http:\/\/41.205.93.154\/NICKTOONS\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "http:\/\/stream.mcquack.net\/443\/index.m3u8",
-        "url": "http:\/\/stream.mcquack.net\/443\/index.m3u8"
+        "url": "http:\/\/stream.mcquack.net\/443\/index.m3u8",
+        "stream_link": "http:\/\/stream.mcquack.net\/443\/index.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "https:\/\/stream8.cinerama.uz\/1500\/playlist.m3u8",
-        "url": "https:\/\/stream8.cinerama.uz\/1500\/playlist.m3u8"
+        "url": "https:\/\/stream8.cinerama.uz\/1500\/playlist.m3u8",
+        "stream_link": "https:\/\/stream8.cinerama.uz\/1500\/playlist.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "https:\/\/x1colegal.com\/hls\/stream.m3u8",
-        "url": "https:\/\/x1colegal.com\/hls\/stream.m3u8"
+        "url": "https:\/\/x1colegal.com\/hls\/stream.m3u8",
+        "stream_link": "https:\/\/x1colegal.com\/hls\/stream.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "stream_link": "http:\/\/151.80.18.177:86\/Nickelodeon_FR\/index.m3u8",
-        "url": "http:\/\/151.80.18.177:86\/Nickelodeon_FR\/index.m3u8"
+        "url": "http:\/\/151.80.18.177:86\/Nickelodeon_FR\/index.m3u8",
+        "stream_link": "http:\/\/151.80.18.177:86\/Nickelodeon_FR\/index.m3u8"
       }
     ],
     "url": "http:\/\/41.205.93.154\/NICKTOONS\/index.m3u8",
@@ -5994,66 +5994,66 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "http:\/\/45.228.234.30:16000\/play\/a01s\/index.m3u8",
-        "url": "http:\/\/45.228.234.30:16000\/play\/a01s\/index.m3u8"
+        "url": "http:\/\/45.228.234.30:16000\/play\/a01s\/index.m3u8",
+        "stream_link": "http:\/\/45.228.234.30:16000\/play\/a01s\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/discovery_kids\/index.m3u8",
         "url": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/discovery_kids\/index.m3u8",
+        "stream_link": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/discovery_kids\/index.m3u8",
         "referer": "https:\/\/toffeelive.com\/"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/discovery_kids_abr\/index.m3u8",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/discovery_kids_abr\/index.m3u8"
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/discovery_kids_abr\/index.m3u8",
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/discovery_kids_abr\/index.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "https:\/\/stream.ottplus.live\/live\/discovery_kids_abr\/index.m3u8",
-        "url": "https:\/\/stream.ottplus.live\/live\/discovery_kids_abr\/index.m3u8"
+        "url": "https:\/\/stream.ottplus.live\/live\/discovery_kids_abr\/index.m3u8",
+        "stream_link": "https:\/\/stream.ottplus.live\/live\/discovery_kids_abr\/index.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "stream_link": "https:\/\/cdn.toffeekids.workers.dev\/live\/discovery_kids.m3u8",
-        "url": "https:\/\/cdn.toffeekids.workers.dev\/live\/discovery_kids.m3u8"
+        "url": "https:\/\/cdn.toffeekids.workers.dev\/live\/discovery_kids.m3u8",
+        "stream_link": "https:\/\/cdn.toffeekids.workers.dev\/live\/discovery_kids.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "http:\/\/45.228.234.30:16000\/play\/a01s\/index.m3u8",
-        "url": "http:\/\/45.228.234.30:16000\/play\/a01s\/index.m3u8"
+        "url": "http:\/\/45.228.234.30:16000\/play\/a01s\/index.m3u8",
+        "stream_link": "http:\/\/45.228.234.30:16000\/play\/a01s\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/discovery_kids\/index.m3u8",
         "url": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/discovery_kids\/index.m3u8",
+        "stream_link": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/discovery_kids\/index.m3u8",
         "referer": "https:\/\/toffeelive.com\/"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/discovery_kids_abr\/index.m3u8",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/discovery_kids_abr\/index.m3u8"
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/discovery_kids_abr\/index.m3u8",
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/discovery_kids_abr\/index.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "https:\/\/stream.ottplus.live\/live\/discovery_kids_abr\/index.m3u8",
-        "url": "https:\/\/stream.ottplus.live\/live\/discovery_kids_abr\/index.m3u8"
+        "url": "https:\/\/stream.ottplus.live\/live\/discovery_kids_abr\/index.m3u8",
+        "stream_link": "https:\/\/stream.ottplus.live\/live\/discovery_kids_abr\/index.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "stream_link": "https:\/\/cdn.toffeekids.workers.dev\/live\/discovery_kids.m3u8",
-        "url": "https:\/\/cdn.toffeekids.workers.dev\/live\/discovery_kids.m3u8"
+        "url": "https:\/\/cdn.toffeekids.workers.dev\/live\/discovery_kids.m3u8",
+        "stream_link": "https:\/\/cdn.toffeekids.workers.dev\/live\/discovery_kids.m3u8"
       }
     ],
     "url": "http:\/\/45.228.234.30:16000\/play\/a01s\/index.m3u8",
@@ -6072,64 +6072,64 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "http:\/\/181.119.215.61:8000\/play\/a0g1\/index.m3u8",
-        "url": "http:\/\/181.119.215.61:8000\/play\/a0g1\/index.m3u8"
+        "url": "http:\/\/181.119.215.61:8000\/play\/a0g1\/index.m3u8",
+        "stream_link": "http:\/\/181.119.215.61:8000\/play\/a0g1\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "http:\/\/181.78.14.26:4000\/play\/a073\/index.m3u8",
-        "url": "http:\/\/181.78.14.26:4000\/play\/a073\/index.m3u8"
+        "url": "http:\/\/181.78.14.26:4000\/play\/a073\/index.m3u8",
+        "stream_link": "http:\/\/181.78.14.26:4000\/play\/a073\/index.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "http:\/\/45.134.141.161:2200\/ARG\/Disney_Junior\/index.m3u8",
-        "url": "http:\/\/45.134.141.161:2200\/ARG\/Disney_Junior\/index.m3u8"
+        "url": "http:\/\/45.134.141.161:2200\/ARG\/Disney_Junior\/index.m3u8",
+        "stream_link": "http:\/\/45.134.141.161:2200\/ARG\/Disney_Junior\/index.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "http:\/\/45.185.163.75:8000\/play\/a016\/index.m3u8",
-        "url": "http:\/\/45.185.163.75:8000\/play\/a016\/index.m3u8"
+        "url": "http:\/\/45.185.163.75:8000\/play\/a016\/index.m3u8",
+        "stream_link": "http:\/\/45.185.163.75:8000\/play\/a016\/index.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "stream_link": "http:\/\/23.237.104.106:8080\/USA_DISNEY_JUNIOR\/index.m3u8",
-        "url": "http:\/\/23.237.104.106:8080\/USA_DISNEY_JUNIOR\/index.m3u8"
+        "url": "http:\/\/23.237.104.106:8080\/USA_DISNEY_JUNIOR\/index.m3u8",
+        "stream_link": "http:\/\/23.237.104.106:8080\/USA_DISNEY_JUNIOR\/index.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "http:\/\/181.119.215.61:8000\/play\/a0g1\/index.m3u8",
-        "url": "http:\/\/181.119.215.61:8000\/play\/a0g1\/index.m3u8"
+        "url": "http:\/\/181.119.215.61:8000\/play\/a0g1\/index.m3u8",
+        "stream_link": "http:\/\/181.119.215.61:8000\/play\/a0g1\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "http:\/\/181.78.14.26:4000\/play\/a073\/index.m3u8",
-        "url": "http:\/\/181.78.14.26:4000\/play\/a073\/index.m3u8"
+        "url": "http:\/\/181.78.14.26:4000\/play\/a073\/index.m3u8",
+        "stream_link": "http:\/\/181.78.14.26:4000\/play\/a073\/index.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "http:\/\/45.134.141.161:2200\/ARG\/Disney_Junior\/index.m3u8",
-        "url": "http:\/\/45.134.141.161:2200\/ARG\/Disney_Junior\/index.m3u8"
+        "url": "http:\/\/45.134.141.161:2200\/ARG\/Disney_Junior\/index.m3u8",
+        "stream_link": "http:\/\/45.134.141.161:2200\/ARG\/Disney_Junior\/index.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "http:\/\/45.185.163.75:8000\/play\/a016\/index.m3u8",
-        "url": "http:\/\/45.185.163.75:8000\/play\/a016\/index.m3u8"
+        "url": "http:\/\/45.185.163.75:8000\/play\/a016\/index.m3u8",
+        "stream_link": "http:\/\/45.185.163.75:8000\/play\/a016\/index.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "stream_link": "http:\/\/23.237.104.106:8080\/USA_DISNEY_JUNIOR\/index.m3u8",
-        "url": "http:\/\/23.237.104.106:8080\/USA_DISNEY_JUNIOR\/index.m3u8"
+        "url": "http:\/\/23.237.104.106:8080\/USA_DISNEY_JUNIOR\/index.m3u8",
+        "stream_link": "http:\/\/23.237.104.106:8080\/USA_DISNEY_JUNIOR\/index.m3u8"
       }
     ],
     "url": "http:\/\/181.119.215.61:8000\/play\/a0g1\/index.m3u8",
@@ -8015,45 +8015,6 @@
     "url": "http:\/\/103.135.253.32:8080\/HUNGAMA\/index.m3u8#fb:M3U_World_4K",
     "server1": "http:\/\/103.135.253.32:8080\/HUNGAMA\/index.m3u8#fb:M3U_World_4K",
     "server2": "http:\/\/103.135.253.32:8080\/HUNGAMA\/index.m3u8#skym3u.dev"
-  },
-  {
-    "id": "146",
-    "category": "🎟️ Movie",
-    "name": "Sony Max HD",
-    "logo": "https:\/\/assets-prod.services.toffeelive.com\/f_png,w_300,q_85\/Ai51-JQBv9knK3AH_jWs\/posters\/663e52a6-1a9f-4458-b4aa-7c03d84972f1.webp",
-    "servers": [
-      {
-        "name": "Server 1",
-        "display_name": "Server 1",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/max_hd_abr\/index.m3u8",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/max_hd_abr\/index.m3u8"
-      },
-      {
-        "name": "Server 2",
-        "display_name": "Server 2",
-        "url": "https:\/\/techandeat.online\/sliv\/stream.m3u8?id=1000009247",
-        "stream_link": "https:\/\/techandeat.online\/sliv\/stream.m3u8?id=1000009247",
-        "referer": "https:\/\/techandeat.online"
-      }
-    ],
-    "link_live": [
-      {
-        "name": "Server 1",
-        "display_name": "Server 1",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/max_hd_abr\/index.m3u8",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/max_hd_abr\/index.m3u8"
-      },
-      {
-        "name": "Server 2",
-        "display_name": "Server 2",
-        "url": "https:\/\/techandeat.online\/sliv\/stream.m3u8?id=1000009247",
-        "stream_link": "https:\/\/techandeat.online\/sliv\/stream.m3u8?id=1000009247",
-        "referer": "https:\/\/techandeat.online"
-      }
-    ],
-    "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/max_hd_abr\/index.m3u8",
-    "server1": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/max_hd_abr\/index.m3u8",
-    "server2": "https:\/\/techandeat.online\/sliv\/stream.m3u8?id=1000009247"
   },
   {
     "id": "147",
