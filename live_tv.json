@@ -4271,20 +4271,33 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "https:\/\/live-stream.utkalbongo.com\/hls\/livebanglatvstream.m3u8",
-        "stream_link": "https:\/\/live-stream.utkalbongo.com\/hls\/livebanglatvstream.m3u8"
+        "stream_link": "https:\/\/live-stream.utkalbongo.com\/hls\/livebanglatvstream.m3u8",
+        "url": "https:\/\/live-stream.utkalbongo.com\/hls\/livebanglatvstream.m3u8"
+      },
+      {
+        "name": "Server 2",
+        "display_name": "Server 2",
+        "stream_link": "https:\/\/live-stream.utkalbongo.com\/hls\/livebanglatvstream.m3u8",
+        "url": "https:\/\/live-stream.utkalbongo.com\/hls\/livebanglatvstream.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "https:\/\/live-stream.utkalbongo.com\/hls\/livebanglatvstream.m3u8",
-        "stream_link": "https:\/\/live-stream.utkalbongo.com\/hls\/livebanglatvstream.m3u8"
+        "stream_link": "https:\/\/live-stream.utkalbongo.com\/hls\/livebanglatvstream.m3u8",
+        "url": "https:\/\/live-stream.utkalbongo.com\/hls\/livebanglatvstream.m3u8"
+      },
+      {
+        "name": "Server 2",
+        "display_name": "Server 2",
+        "stream_link": "https:\/\/live-stream.utkalbongo.com\/hls\/livebanglatvstream.m3u8",
+        "url": "https:\/\/live-stream.utkalbongo.com\/hls\/livebanglatvstream.m3u8"
       }
     ],
     "url": "https:\/\/live-stream.utkalbongo.com\/hls\/livebanglatvstream.m3u8",
-    "server1": "https:\/\/live-stream.utkalbongo.com\/hls\/livebanglatvstream.m3u8"
+    "server1": "https:\/\/live-stream.utkalbongo.com\/hls\/livebanglatvstream.m3u8",
+    "server2": "https:\/\/live-stream.utkalbongo.com\/hls\/livebanglatvstream.m3u8"
   },
   {
     "id": "61",
