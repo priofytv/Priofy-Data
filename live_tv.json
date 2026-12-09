@@ -4384,33 +4384,46 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "https:\/\/live-bangla.akamaized.net\/liveabr\/pub-iobanglakp3sff\/live_720p\/chunks.m3u8",
-        "stream_link": "https:\/\/live-bangla.akamaized.net\/liveabr\/pub-iobanglakp3sff\/live_720p\/chunks.m3u8"
+        "stream_link": "https:\/\/live-bangla.akamaized.net\/liveabr\/playlist.m3u8",
+        "url": "https:\/\/live-bangla.akamaized.net\/liveabr\/playlist.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "url": "https:\/\/live-bangla.akamaized.net\/liveabr\/playlist.m3u8",
-        "stream_link": "https:\/\/live-bangla.akamaized.net\/liveabr\/playlist.m3u8"
+        "stream_link": "https:\/\/live-bangla.akamaized.net\/liveabr\/pub-iobanglakp3sff\/live_720p\/chunks.m3u8",
+        "url": "https:\/\/live-bangla.akamaized.net\/liveabr\/pub-iobanglakp3sff\/live_720p\/chunks.m3u8"
+      },
+      {
+        "name": "Server 3",
+        "display_name": "Server 3",
+        "stream_link": "https:\/\/live-bangla.akamaized.net\/liveabr\/playlist.m3u8",
+        "url": "https:\/\/live-bangla.akamaized.net\/liveabr\/playlist.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "https:\/\/live-bangla.akamaized.net\/liveabr\/pub-iobanglakp3sff\/live_720p\/chunks.m3u8",
-        "stream_link": "https:\/\/live-bangla.akamaized.net\/liveabr\/pub-iobanglakp3sff\/live_720p\/chunks.m3u8"
+        "stream_link": "https:\/\/live-bangla.akamaized.net\/liveabr\/playlist.m3u8",
+        "url": "https:\/\/live-bangla.akamaized.net\/liveabr\/playlist.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "url": "https:\/\/live-bangla.akamaized.net\/liveabr\/playlist.m3u8",
-        "stream_link": "https:\/\/live-bangla.akamaized.net\/liveabr\/playlist.m3u8"
+        "stream_link": "https:\/\/live-bangla.akamaized.net\/liveabr\/pub-iobanglakp3sff\/live_720p\/chunks.m3u8",
+        "url": "https:\/\/live-bangla.akamaized.net\/liveabr\/pub-iobanglakp3sff\/live_720p\/chunks.m3u8"
+      },
+      {
+        "name": "Server 3",
+        "display_name": "Server 3",
+        "stream_link": "https:\/\/live-bangla.akamaized.net\/liveabr\/playlist.m3u8",
+        "url": "https:\/\/live-bangla.akamaized.net\/liveabr\/playlist.m3u8"
       }
     ],
-    "url": "https:\/\/live-bangla.akamaized.net\/liveabr\/pub-iobanglakp3sff\/live_720p\/chunks.m3u8",
-    "server1": "https:\/\/live-bangla.akamaized.net\/liveabr\/pub-iobanglakp3sff\/live_720p\/chunks.m3u8",
-    "server2": "https:\/\/live-bangla.akamaized.net\/liveabr\/playlist.m3u8"
+    "url": "https:\/\/live-bangla.akamaized.net\/liveabr\/playlist.m3u8",
+    "server1": "https:\/\/live-bangla.akamaized.net\/liveabr\/playlist.m3u8",
+    "server2": "https:\/\/live-bangla.akamaized.net\/liveabr\/pub-iobanglakp3sff\/live_720p\/chunks.m3u8",
+    "server3": "https:\/\/live-bangla.akamaized.net\/liveabr\/playlist.m3u8"
   },
   {
     "id": "63",
