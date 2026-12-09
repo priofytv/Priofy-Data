@@ -5482,20 +5482,46 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "https:\/\/amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv\/playlist.m3u8",
-        "stream_link": "https:\/\/amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv\/playlist.m3u8"
+        "stream_link": "https:\/\/fta.ektv.in\/live\/43\/43_0.m3u8",
+        "url": "https:\/\/fta.ektv.in\/live\/43\/43_0.m3u8"
+      },
+      {
+        "name": "Server 2",
+        "display_name": "Server 2",
+        "stream_link": "https:\/\/cdn.pishow.tv\/ott\/live\/419\/master.m3u8",
+        "url": "https:\/\/cdn.pishow.tv\/ott\/live\/419\/master.m3u8"
+      },
+      {
+        "name": "Server 3",
+        "display_name": "Server 3",
+        "stream_link": "https:\/\/amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv\/playlist.m3u8",
+        "url": "https:\/\/amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv\/playlist.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "https:\/\/amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv\/playlist.m3u8",
-        "stream_link": "https:\/\/amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv\/playlist.m3u8"
+        "stream_link": "https:\/\/fta.ektv.in\/live\/43\/43_0.m3u8",
+        "url": "https:\/\/fta.ektv.in\/live\/43\/43_0.m3u8"
+      },
+      {
+        "name": "Server 2",
+        "display_name": "Server 2",
+        "stream_link": "https:\/\/cdn.pishow.tv\/ott\/live\/419\/master.m3u8",
+        "url": "https:\/\/cdn.pishow.tv\/ott\/live\/419\/master.m3u8"
+      },
+      {
+        "name": "Server 3",
+        "display_name": "Server 3",
+        "stream_link": "https:\/\/amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv\/playlist.m3u8",
+        "url": "https:\/\/amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv\/playlist.m3u8"
       }
     ],
-    "server1": "https:\/\/amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv\/playlist.m3u8",
-    "url": "https:\/\/amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv\/playlist.m3u8"
+    "url": "https:\/\/fta.ektv.in\/live\/43\/43_0.m3u8",
+    "server1": "https:\/\/fta.ektv.in\/live\/43\/43_0.m3u8",
+    "server2": "https:\/\/cdn.pishow.tv\/ott\/live\/419\/master.m3u8",
+    "server3": "https:\/\/amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv\/playlist.m3u8"
   },
   {
     "id": "85",
@@ -5892,59 +5918,72 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "http:\/\/stream.mcquack.net\/443\/index.m3u8",
-        "stream_link": "http:\/\/stream.mcquack.net\/443\/index.m3u8"
+        "stream_link": "http:\/\/41.205.93.154\/NICKTOONS\/index.m3u8",
+        "url": "http:\/\/41.205.93.154\/NICKTOONS\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "url": "https:\/\/stream8.cinerama.uz\/1500\/playlist.m3u8",
-        "stream_link": "https:\/\/stream8.cinerama.uz\/1500\/playlist.m3u8"
+        "stream_link": "http:\/\/stream.mcquack.net\/443\/index.m3u8",
+        "url": "http:\/\/stream.mcquack.net\/443\/index.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "url": "https:\/\/x1colegal.com\/hls\/stream.m3u8",
-        "stream_link": "https:\/\/x1colegal.com\/hls\/stream.m3u8"
+        "stream_link": "https:\/\/stream8.cinerama.uz\/1500\/playlist.m3u8",
+        "url": "https:\/\/stream8.cinerama.uz\/1500\/playlist.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "url": "http:\/\/151.80.18.177:86\/Nickelodeon_FR\/index.m3u8",
-        "stream_link": "http:\/\/151.80.18.177:86\/Nickelodeon_FR\/index.m3u8"
+        "stream_link": "https:\/\/x1colegal.com\/hls\/stream.m3u8",
+        "url": "https:\/\/x1colegal.com\/hls\/stream.m3u8"
+      },
+      {
+        "name": "Server 5",
+        "display_name": "Server 5",
+        "stream_link": "http:\/\/151.80.18.177:86\/Nickelodeon_FR\/index.m3u8",
+        "url": "http:\/\/151.80.18.177:86\/Nickelodeon_FR\/index.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "http:\/\/stream.mcquack.net\/443\/index.m3u8",
-        "stream_link": "http:\/\/stream.mcquack.net\/443\/index.m3u8"
+        "stream_link": "http:\/\/41.205.93.154\/NICKTOONS\/index.m3u8",
+        "url": "http:\/\/41.205.93.154\/NICKTOONS\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "url": "https:\/\/stream8.cinerama.uz\/1500\/playlist.m3u8",
-        "stream_link": "https:\/\/stream8.cinerama.uz\/1500\/playlist.m3u8"
+        "stream_link": "http:\/\/stream.mcquack.net\/443\/index.m3u8",
+        "url": "http:\/\/stream.mcquack.net\/443\/index.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "url": "https:\/\/x1colegal.com\/hls\/stream.m3u8",
-        "stream_link": "https:\/\/x1colegal.com\/hls\/stream.m3u8"
+        "stream_link": "https:\/\/stream8.cinerama.uz\/1500\/playlist.m3u8",
+        "url": "https:\/\/stream8.cinerama.uz\/1500\/playlist.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "url": "http:\/\/151.80.18.177:86\/Nickelodeon_FR\/index.m3u8",
-        "stream_link": "http:\/\/151.80.18.177:86\/Nickelodeon_FR\/index.m3u8"
+        "stream_link": "https:\/\/x1colegal.com\/hls\/stream.m3u8",
+        "url": "https:\/\/x1colegal.com\/hls\/stream.m3u8"
+      },
+      {
+        "name": "Server 5",
+        "display_name": "Server 5",
+        "stream_link": "http:\/\/151.80.18.177:86\/Nickelodeon_FR\/index.m3u8",
+        "url": "http:\/\/151.80.18.177:86\/Nickelodeon_FR\/index.m3u8"
       }
     ],
-    "url": "http:\/\/stream.mcquack.net\/443\/index.m3u8",
-    "server1": "http:\/\/stream.mcquack.net\/443\/index.m3u8",
-    "server2": "https:\/\/stream8.cinerama.uz\/1500\/playlist.m3u8",
-    "server3": "https:\/\/x1colegal.com\/hls\/stream.m3u8",
-    "server4": "http:\/\/151.80.18.177:86\/Nickelodeon_FR\/index.m3u8"
+    "url": "http:\/\/41.205.93.154\/NICKTOONS\/index.m3u8",
+    "server1": "http:\/\/41.205.93.154\/NICKTOONS\/index.m3u8",
+    "server2": "http:\/\/stream.mcquack.net\/443\/index.m3u8",
+    "server3": "https:\/\/stream8.cinerama.uz\/1500\/playlist.m3u8",
+    "server4": "https:\/\/x1colegal.com\/hls\/stream.m3u8",
+    "server5": "http:\/\/151.80.18.177:86\/Nickelodeon_FR\/index.m3u8"
   },
   {
     "id": "95",
