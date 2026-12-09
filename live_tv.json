@@ -1933,20 +1933,59 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "https:\/\/stream.shariarsuvo.com\/hls5\/rajdhanicable.m3u8",
-        "stream_link": "https:\/\/stream.shariarsuvo.com\/hls5\/rajdhanicable.m3u8"
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/rajdhani_tv.m3u8",
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/rajdhani_tv.m3u8"
+      },
+      {
+        "name": "Server 2",
+        "display_name": "Server 2",
+        "stream_link": "https:\/\/stream.shariarsuvo.com\/hls5\/rajdhanicable.m3u8",
+        "url": "https:\/\/stream.shariarsuvo.com\/hls5\/rajdhanicable.m3u8"
+      },
+      {
+        "name": "Server 3",
+        "display_name": "Server 3",
+        "stream_link": "https:\/\/stream.shariarsuvo.com\/hls6\/rajdhaniweb.m3u8",
+        "url": "https:\/\/stream.shariarsuvo.com\/hls6\/rajdhaniweb.m3u8"
+      },
+      {
+        "name": "Server 4",
+        "display_name": "Server 4",
+        "stream_link": "https:\/\/stream.shariarsuvo.com\/hls5\/rajdhanicable.m3u8",
+        "url": "https:\/\/stream.shariarsuvo.com\/hls5\/rajdhanicable.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "https:\/\/stream.shariarsuvo.com\/hls5\/rajdhanicable.m3u8",
-        "stream_link": "https:\/\/stream.shariarsuvo.com\/hls5\/rajdhanicable.m3u8"
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/rajdhani_tv.m3u8",
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/rajdhani_tv.m3u8"
+      },
+      {
+        "name": "Server 2",
+        "display_name": "Server 2",
+        "stream_link": "https:\/\/stream.shariarsuvo.com\/hls5\/rajdhanicable.m3u8",
+        "url": "https:\/\/stream.shariarsuvo.com\/hls5\/rajdhanicable.m3u8"
+      },
+      {
+        "name": "Server 3",
+        "display_name": "Server 3",
+        "stream_link": "https:\/\/stream.shariarsuvo.com\/hls6\/rajdhaniweb.m3u8",
+        "url": "https:\/\/stream.shariarsuvo.com\/hls6\/rajdhaniweb.m3u8"
+      },
+      {
+        "name": "Server 4",
+        "display_name": "Server 4",
+        "stream_link": "https:\/\/stream.shariarsuvo.com\/hls5\/rajdhanicable.m3u8",
+        "url": "https:\/\/stream.shariarsuvo.com\/hls5\/rajdhanicable.m3u8"
       }
     ],
-    "url": "https:\/\/stream.shariarsuvo.com\/hls5\/rajdhanicable.m3u8",
-    "server1": "https:\/\/stream.shariarsuvo.com\/hls5\/rajdhanicable.m3u8"
+    "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/rajdhani_tv.m3u8",
+    "server1": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/rajdhani_tv.m3u8",
+    "server2": "https:\/\/stream.shariarsuvo.com\/hls5\/rajdhanicable.m3u8",
+    "server3": "https:\/\/stream.shariarsuvo.com\/hls6\/rajdhaniweb.m3u8",
+    "server4": "https:\/\/stream.shariarsuvo.com\/hls5\/rajdhanicable.m3u8"
   },
   {
     "id": "25",
