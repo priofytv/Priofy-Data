@@ -330,59 +330,33 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/dbcnews.stream\/tracks-v1a1\/mono.m3u8",
-        "stream_link": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/dbcnews.stream\/tracks-v1a1\/mono.m3u8"
+        "stream_link": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/dbcnews.stream\/tracks-v1a1\/mono.m3u8",
+        "url": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/dbcnews.stream\/tracks-v1a1\/mono.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "url": "https:\/\/tvsen6.aynaott.com\/pF66Tkz0qFwP2aMMqHyt\/index.m3u8",
-        "stream_link": "https:\/\/tvsen6.aynaott.com\/pF66Tkz0qFwP2aMMqHyt\/index.m3u8"
-      },
-      {
-        "name": "Server 3",
-        "display_name": "Server 3",
-        "url": "https:\/\/tv.kbhub.online\/Bangladesh\/DBC-News.m3u8",
-        "stream_link": "https:\/\/tv.kbhub.online\/Bangladesh\/DBC-News.m3u8"
-      },
-      {
-        "name": "Server 4",
-        "display_name": "Server 4",
-        "url": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/420.ts",
-        "stream_link": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/420.ts"
+        "stream_link": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/420.ts",
+        "url": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/420.ts"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/dbcnews.stream\/tracks-v1a1\/mono.m3u8",
-        "stream_link": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/dbcnews.stream\/tracks-v1a1\/mono.m3u8"
+        "stream_link": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/dbcnews.stream\/tracks-v1a1\/mono.m3u8",
+        "url": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/dbcnews.stream\/tracks-v1a1\/mono.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "url": "https:\/\/tvsen6.aynaott.com\/pF66Tkz0qFwP2aMMqHyt\/index.m3u8",
-        "stream_link": "https:\/\/tvsen6.aynaott.com\/pF66Tkz0qFwP2aMMqHyt\/index.m3u8"
-      },
-      {
-        "name": "Server 3",
-        "display_name": "Server 3",
-        "url": "https:\/\/tv.kbhub.online\/Bangladesh\/DBC-News.m3u8",
-        "stream_link": "https:\/\/tv.kbhub.online\/Bangladesh\/DBC-News.m3u8"
-      },
-      {
-        "name": "Server 4",
-        "display_name": "Server 4",
-        "url": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/420.ts",
-        "stream_link": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/420.ts"
+        "stream_link": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/420.ts",
+        "url": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/420.ts"
       }
     ],
     "url": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/dbcnews.stream\/tracks-v1a1\/mono.m3u8",
     "server1": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/dbcnews.stream\/tracks-v1a1\/mono.m3u8",
-    "server2": "https:\/\/tvsen6.aynaott.com\/pF66Tkz0qFwP2aMMqHyt\/index.m3u8",
-    "server3": "https:\/\/tv.kbhub.online\/Bangladesh\/DBC-News.m3u8",
-    "server4": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/420.ts"
+    "server2": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/420.ts"
   },
   {
     "id": "11",
