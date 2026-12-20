@@ -2947,111 +2947,72 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "https:\/\/d1rc86nwwc9fag.cloudfront.net\/260723\/smil:zeebangla.smil\/chunklist_b896000.m3u8",
-        "stream_link": "https:\/\/d1rc86nwwc9fag.cloudfront.net\/260723\/smil:zeebangla.smil\/chunklist_b896000.m3u8"
+        "stream_link": "https:\/\/d1rc86nwwc9fag.cloudfront.net\/260723\/smil:zeebangla.smil\/chunklist_b896000.m3u8",
+        "url": "https:\/\/d1rc86nwwc9fag.cloudfront.net\/260723\/smil:zeebangla.smil\/chunklist_b896000.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "url": "https:\/\/raw.githubusercontent.com\/ahan443\/vibe-tv\/refs\/heads\/main\/ZeeBanglaHD.m3u8",
-        "stream_link": "https:\/\/raw.githubusercontent.com\/ahan443\/vibe-tv\/refs\/heads\/main\/ZeeBanglaHD.m3u8"
+        "stream_link": "https:\/\/raw.githubusercontent.com\/ahan443\/vibe-tv\/refs\/heads\/main\/ZeeBanglaHD.m3u8",
+        "url": "https:\/\/raw.githubusercontent.com\/ahan443\/vibe-tv\/refs\/heads\/main\/ZeeBanglaHD.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "url": "https:\/\/raw.githubusercontent.com\/amazeyourself\/adaptive-streams\/refs\/heads\/main\/streams\/in\/YuppTV\/ZeeBanglaHD.m3u8",
-        "stream_link": "https:\/\/raw.githubusercontent.com\/amazeyourself\/adaptive-streams\/refs\/heads\/main\/streams\/in\/YuppTV\/ZeeBanglaHD.m3u8"
+        "stream_link": "https:\/\/raw.githubusercontent.com\/amazeyourself\/adaptive-streams\/refs\/heads\/main\/streams\/in\/YuppTV\/ZeeBanglaHD.m3u8",
+        "url": "https:\/\/raw.githubusercontent.com\/amazeyourself\/adaptive-streams\/refs\/heads\/main\/streams\/in\/YuppTV\/ZeeBanglaHD.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "url": "http:\/\/rgkkw.live:80\/live\/1Aoen7elp5\/IgMJ60tmAa\/98881.ts",
-        "stream_link": "http:\/\/rgkkw.live:80\/live\/1Aoen7elp5\/IgMJ60tmAa\/98881.ts"
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/zee_bangla_720\/index.m3u8",
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/zee_bangla_720\/index.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "url": "https:\/\/tvsen6.aynaott.com\/ZeeBangla\/tracks-v1a1\/mono.ts.m3u8",
-        "stream_link": "https:\/\/tvsen6.aynaott.com\/ZeeBangla\/tracks-v1a1\/mono.ts.m3u8"
-      },
-      {
-        "name": "Server 6",
-        "display_name": "Server 6",
-        "url": "https:\/\/d1rc86nwwc9fag.cloudfront.net\/260723\/smil:zeebangla.smil\/chunklist_b2628000.m3u8",
-        "stream_link": "https:\/\/d1rc86nwwc9fag.cloudfront.net\/260723\/smil:zeebangla.smil\/chunklist_b2628000.m3u8"
-      },
-      {
-        "name": "Server 7",
-        "display_name": "Server 7",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/zee_bangla_720\/index.m3u8",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/zee_bangla_720\/index.m3u8"
-      },
-      {
-        "name": "Server 8",
-        "display_name": "Server 8",
-        "url": "https:\/\/stream.ottplus.live\/live\/zee_bangla_abr\/live\/zee_bangla_720\/chunks.m3u8",
-        "stream_link": "https:\/\/stream.ottplus.live\/live\/zee_bangla_abr\/live\/zee_bangla_720\/chunks.m3u8"
+        "stream_link": "https:\/\/stream.ottplus.live\/live\/zee_bangla_abr\/live\/zee_bangla_720\/chunks.m3u8",
+        "url": "https:\/\/stream.ottplus.live\/live\/zee_bangla_abr\/live\/zee_bangla_720\/chunks.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "https:\/\/d1rc86nwwc9fag.cloudfront.net\/260723\/smil:zeebangla.smil\/chunklist_b896000.m3u8",
-        "stream_link": "https:\/\/d1rc86nwwc9fag.cloudfront.net\/260723\/smil:zeebangla.smil\/chunklist_b896000.m3u8"
+        "stream_link": "https:\/\/d1rc86nwwc9fag.cloudfront.net\/260723\/smil:zeebangla.smil\/chunklist_b896000.m3u8",
+        "url": "https:\/\/d1rc86nwwc9fag.cloudfront.net\/260723\/smil:zeebangla.smil\/chunklist_b896000.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "url": "https:\/\/raw.githubusercontent.com\/ahan443\/vibe-tv\/refs\/heads\/main\/ZeeBanglaHD.m3u8",
-        "stream_link": "https:\/\/raw.githubusercontent.com\/ahan443\/vibe-tv\/refs\/heads\/main\/ZeeBanglaHD.m3u8"
+        "stream_link": "https:\/\/raw.githubusercontent.com\/ahan443\/vibe-tv\/refs\/heads\/main\/ZeeBanglaHD.m3u8",
+        "url": "https:\/\/raw.githubusercontent.com\/ahan443\/vibe-tv\/refs\/heads\/main\/ZeeBanglaHD.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "url": "https:\/\/raw.githubusercontent.com\/amazeyourself\/adaptive-streams\/refs\/heads\/main\/streams\/in\/YuppTV\/ZeeBanglaHD.m3u8",
-        "stream_link": "https:\/\/raw.githubusercontent.com\/amazeyourself\/adaptive-streams\/refs\/heads\/main\/streams\/in\/YuppTV\/ZeeBanglaHD.m3u8"
+        "stream_link": "https:\/\/raw.githubusercontent.com\/amazeyourself\/adaptive-streams\/refs\/heads\/main\/streams\/in\/YuppTV\/ZeeBanglaHD.m3u8",
+        "url": "https:\/\/raw.githubusercontent.com\/amazeyourself\/adaptive-streams\/refs\/heads\/main\/streams\/in\/YuppTV\/ZeeBanglaHD.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "url": "http:\/\/rgkkw.live:80\/live\/1Aoen7elp5\/IgMJ60tmAa\/98881.ts",
-        "stream_link": "http:\/\/rgkkw.live:80\/live\/1Aoen7elp5\/IgMJ60tmAa\/98881.ts"
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/zee_bangla_720\/index.m3u8",
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/zee_bangla_720\/index.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "url": "https:\/\/tvsen6.aynaott.com\/ZeeBangla\/tracks-v1a1\/mono.ts.m3u8",
-        "stream_link": "https:\/\/tvsen6.aynaott.com\/ZeeBangla\/tracks-v1a1\/mono.ts.m3u8"
-      },
-      {
-        "name": "Server 6",
-        "display_name": "Server 6",
-        "url": "https:\/\/d1rc86nwwc9fag.cloudfront.net\/260723\/smil:zeebangla.smil\/chunklist_b2628000.m3u8",
-        "stream_link": "https:\/\/d1rc86nwwc9fag.cloudfront.net\/260723\/smil:zeebangla.smil\/chunklist_b2628000.m3u8"
-      },
-      {
-        "name": "Server 7",
-        "display_name": "Server 7",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/zee_bangla_720\/index.m3u8",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/zee_bangla_720\/index.m3u8"
-      },
-      {
-        "name": "Server 8",
-        "display_name": "Server 8",
-        "url": "https:\/\/stream.ottplus.live\/live\/zee_bangla_abr\/live\/zee_bangla_720\/chunks.m3u8",
-        "stream_link": "https:\/\/stream.ottplus.live\/live\/zee_bangla_abr\/live\/zee_bangla_720\/chunks.m3u8"
+        "stream_link": "https:\/\/stream.ottplus.live\/live\/zee_bangla_abr\/live\/zee_bangla_720\/chunks.m3u8",
+        "url": "https:\/\/stream.ottplus.live\/live\/zee_bangla_abr\/live\/zee_bangla_720\/chunks.m3u8"
       }
     ],
     "url": "https:\/\/d1rc86nwwc9fag.cloudfront.net\/260723\/smil:zeebangla.smil\/chunklist_b896000.m3u8",
     "server1": "https:\/\/d1rc86nwwc9fag.cloudfront.net\/260723\/smil:zeebangla.smil\/chunklist_b896000.m3u8",
     "server2": "https:\/\/raw.githubusercontent.com\/ahan443\/vibe-tv\/refs\/heads\/main\/ZeeBanglaHD.m3u8",
     "server3": "https:\/\/raw.githubusercontent.com\/amazeyourself\/adaptive-streams\/refs\/heads\/main\/streams\/in\/YuppTV\/ZeeBanglaHD.m3u8",
-    "server4": "http:\/\/rgkkw.live:80\/live\/1Aoen7elp5\/IgMJ60tmAa\/98881.ts",
-    "server5": "https:\/\/tvsen6.aynaott.com\/ZeeBangla\/tracks-v1a1\/mono.ts.m3u8",
-    "server6": "https:\/\/d1rc86nwwc9fag.cloudfront.net\/260723\/smil:zeebangla.smil\/chunklist_b2628000.m3u8",
-    "server7": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/zee_bangla_720\/index.m3u8",
-    "server8": "https:\/\/stream.ottplus.live\/live\/zee_bangla_abr\/live\/zee_bangla_720\/chunks.m3u8"
+    "server4": "https:\/\/drk6xq0vhn.gpcdn.net\/live\/zee_bangla_720\/index.m3u8",
+    "server5": "https:\/\/stream.ottplus.live\/live\/zee_bangla_abr\/live\/zee_bangla_720\/chunks.m3u8"
   },
   {
     "id": "54",
