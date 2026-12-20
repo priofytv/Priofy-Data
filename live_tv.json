@@ -8,28 +8,28 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/nkafmbewiff.gpcdn.net\/tile_2\/master.m3u8",
-        "url": "https:\/\/nkafmbewiff.gpcdn.net\/tile_2\/master.m3u8"
+        "url": "https:\/\/nkafmbewiff.gpcdn.net\/tile_2\/master.m3u8",
+        "stream_link": "https:\/\/nkafmbewiff.gpcdn.net\/tile_2\/master.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/flussonic.defineatoz.com\/btv\/tracks-v1a1\/mono.m3u8",
-        "url": "https:\/\/flussonic.defineatoz.com\/btv\/tracks-v1a1\/mono.m3u8"
+        "url": "https:\/\/flussonic.defineatoz.com\/btv\/tracks-v1a1\/mono.m3u8",
+        "stream_link": "https:\/\/flussonic.defineatoz.com\/btv\/tracks-v1a1\/mono.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/nkafmbewiff.gpcdn.net\/tile_2\/master.m3u8",
-        "url": "https:\/\/nkafmbewiff.gpcdn.net\/tile_2\/master.m3u8"
+        "url": "https:\/\/nkafmbewiff.gpcdn.net\/tile_2\/master.m3u8",
+        "stream_link": "https:\/\/nkafmbewiff.gpcdn.net\/tile_2\/master.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/flussonic.defineatoz.com\/btv\/tracks-v1a1\/mono.m3u8",
-        "url": "https:\/\/flussonic.defineatoz.com\/btv\/tracks-v1a1\/mono.m3u8"
+        "url": "https:\/\/flussonic.defineatoz.com\/btv\/tracks-v1a1\/mono.m3u8",
+        "stream_link": "https:\/\/flussonic.defineatoz.com\/btv\/tracks-v1a1\/mono.m3u8"
       }
     ],
     "url": "https:\/\/nkafmbewiff.gpcdn.net\/tile_2\/master.m3u8",
@@ -82,16 +82,16 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/tvsen6.aynaott.com\/dsrhshRAfAvfsde\/index.m3u8",
-        "url": "https:\/\/tvsen6.aynaott.com\/dsrhshRAfAvfsde\/index.m3u8"
+        "url": "https:\/\/tvsen6.aynaott.com\/dsrhshRAfAvfsde\/index.m3u8",
+        "stream_link": "https:\/\/tvsen6.aynaott.com\/dsrhshRAfAvfsde\/index.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/tvsen6.aynaott.com\/dsrhshRAfAvfsde\/index.m3u8",
-        "url": "https:\/\/tvsen6.aynaott.com\/dsrhshRAfAvfsde\/index.m3u8"
+        "url": "https:\/\/tvsen6.aynaott.com\/dsrhshRAfAvfsde\/index.m3u8",
+        "stream_link": "https:\/\/tvsen6.aynaott.com\/dsrhshRAfAvfsde\/index.m3u8"
       }
     ],
     "url": "https:\/\/tvsen6.aynaott.com\/dsrhshRAfAvfsde\/index.m3u8",
@@ -106,64 +106,64 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/tvsen5.aynaott.com\/xftyxmxymnmAF\/index.m3u8",
-        "url": "https:\/\/tvsen5.aynaott.com\/xftyxmxymnmAF\/index.m3u8"
+        "url": "https:\/\/tvsen5.aynaott.com\/xftyxmxymnmAF\/index.m3u8",
+        "stream_link": "https:\/\/tvsen5.aynaott.com\/xftyxmxymnmAF\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/app.ncare.live\/live-orgin\/atnbanglauk-off.stream\/playlist.m3u8",
-        "url": "https:\/\/app.ncare.live\/live-orgin\/atnbanglauk-off.stream\/playlist.m3u8"
+        "url": "https:\/\/app.ncare.live\/live-orgin\/atnbanglauk-off.stream\/playlist.m3u8",
+        "stream_link": "https:\/\/app.ncare.live\/live-orgin\/atnbanglauk-off.stream\/playlist.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/atnbd-8-org.stream\/tracks-v1a1\/mono.m3u8",
-        "url": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/atnbd-8-org.stream\/tracks-v1a1\/mono.m3u8"
+        "url": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/atnbd-8-org.stream\/tracks-v1a1\/mono.m3u8",
+        "stream_link": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/atnbd-8-org.stream\/tracks-v1a1\/mono.m3u8"
       },
       {
         "name": "Server 3 BD",
         "display_name": "Server 3 BD",
-        "stream_link": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/atnbd-8-org.stream\/index.m3u8",
-        "url": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/atnbd-8-org.stream\/index.m3u8"
+        "url": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/atnbd-8-org.stream\/index.m3u8",
+        "stream_link": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/atnbd-8-org.stream\/index.m3u8"
       },
       {
         "name": "Server 4 UK",
         "display_name": "Server 4 UK",
-        "stream_link": "https:\/\/app.ncare.live\/live-orgin\/atnbanglauk-off.stream\/playlist.m3u8",
-        "url": "https:\/\/app.ncare.live\/live-orgin\/atnbanglauk-off.stream\/playlist.m3u8"
+        "url": "https:\/\/app.ncare.live\/live-orgin\/atnbanglauk-off.stream\/playlist.m3u8",
+        "stream_link": "https:\/\/app.ncare.live\/live-orgin\/atnbanglauk-off.stream\/playlist.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/tvsen5.aynaott.com\/xftyxmxymnmAF\/index.m3u8",
-        "url": "https:\/\/tvsen5.aynaott.com\/xftyxmxymnmAF\/index.m3u8"
+        "url": "https:\/\/tvsen5.aynaott.com\/xftyxmxymnmAF\/index.m3u8",
+        "stream_link": "https:\/\/tvsen5.aynaott.com\/xftyxmxymnmAF\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/app.ncare.live\/live-orgin\/atnbanglauk-off.stream\/playlist.m3u8",
-        "url": "https:\/\/app.ncare.live\/live-orgin\/atnbanglauk-off.stream\/playlist.m3u8"
+        "url": "https:\/\/app.ncare.live\/live-orgin\/atnbanglauk-off.stream\/playlist.m3u8",
+        "stream_link": "https:\/\/app.ncare.live\/live-orgin\/atnbanglauk-off.stream\/playlist.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/atnbd-8-org.stream\/tracks-v1a1\/mono.m3u8",
-        "url": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/atnbd-8-org.stream\/tracks-v1a1\/mono.m3u8"
+        "url": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/atnbd-8-org.stream\/tracks-v1a1\/mono.m3u8",
+        "stream_link": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/atnbd-8-org.stream\/tracks-v1a1\/mono.m3u8"
       },
       {
         "name": "Server 3 BD",
         "display_name": "Server 3 BD",
-        "stream_link": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/atnbd-8-org.stream\/index.m3u8",
-        "url": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/atnbd-8-org.stream\/index.m3u8"
+        "url": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/atnbd-8-org.stream\/index.m3u8",
+        "stream_link": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/atnbd-8-org.stream\/index.m3u8"
       },
       {
         "name": "Server 4 UK",
         "display_name": "Server 4 UK",
-        "stream_link": "https:\/\/app.ncare.live\/live-orgin\/atnbanglauk-off.stream\/playlist.m3u8",
-        "url": "https:\/\/app.ncare.live\/live-orgin\/atnbanglauk-off.stream\/playlist.m3u8"
+        "url": "https:\/\/app.ncare.live\/live-orgin\/atnbanglauk-off.stream\/playlist.m3u8",
+        "stream_link": "https:\/\/app.ncare.live\/live-orgin\/atnbanglauk-off.stream\/playlist.m3u8"
       }
     ],
     "url": "https:\/\/tvsen5.aynaott.com\/xftyxmxymnmAF\/index.m3u8",
@@ -182,28 +182,28 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/atn_news_720\/index.m3u8",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/atn_news_720\/index.m3u8"
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/atn_news_720\/index.m3u8",
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/atn_news_720\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "http:\/\/rgkkw.live:8080\/live\/4dfoydR2gZ\/clever3still\/427.ts",
-        "url": "http:\/\/rgkkw.live:8080\/live\/4dfoydR2gZ\/clever3still\/427.ts"
+        "url": "http:\/\/rgkkw.live:8080\/live\/4dfoydR2gZ\/clever3still\/427.ts",
+        "stream_link": "http:\/\/rgkkw.live:8080\/live\/4dfoydR2gZ\/clever3still\/427.ts"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/atn_news_720\/index.m3u8",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/atn_news_720\/index.m3u8"
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/atn_news_720\/index.m3u8",
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/atn_news_720\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "http:\/\/rgkkw.live:8080\/live\/4dfoydR2gZ\/clever3still\/427.ts",
-        "url": "http:\/\/rgkkw.live:8080\/live\/4dfoydR2gZ\/clever3still\/427.ts"
+        "url": "http:\/\/rgkkw.live:8080\/live\/4dfoydR2gZ\/clever3still\/427.ts",
+        "stream_link": "http:\/\/rgkkw.live:8080\/live\/4dfoydR2gZ\/clever3still\/427.ts"
       }
     ],
     "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/atn_news_720\/index.m3u8",
@@ -219,16 +219,16 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/tvsen5.aynaott.com\/tgUzrtunAFgd\/index.m3u8",
-        "url": "https:\/\/tvsen5.aynaott.com\/tgUzrtunAFgd\/index.m3u8"
+        "url": "https:\/\/tvsen5.aynaott.com\/tgUzrtunAFgd\/index.m3u8",
+        "stream_link": "https:\/\/tvsen5.aynaott.com\/tgUzrtunAFgd\/index.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/tvsen5.aynaott.com\/tgUzrtunAFgd\/index.m3u8",
-        "url": "https:\/\/tvsen5.aynaott.com\/tgUzrtunAFgd\/index.m3u8"
+        "url": "https:\/\/tvsen5.aynaott.com\/tgUzrtunAFgd\/index.m3u8",
+        "stream_link": "https:\/\/tvsen5.aynaott.com\/tgUzrtunAFgd\/index.m3u8"
       }
     ],
     "url": "https:\/\/tvsen5.aynaott.com\/tgUzrtunAFgd\/index.m3u8",
@@ -243,28 +243,28 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/tvsen6.aynaott.com\/FNHpYdAfsdrhgAdfsw\/index.m3u8",
-        "url": "https:\/\/tvsen6.aynaott.com\/FNHpYdAfsdrhgAdfsw\/index.m3u8"
+        "url": "https:\/\/tvsen6.aynaott.com\/FNHpYdAfsdrhgAdfsw\/index.m3u8",
+        "stream_link": "https:\/\/tvsen6.aynaott.com\/FNHpYdAfsdrhgAdfsw\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/tvsen3.b-cdn.net\/qUud8Nxs\/tracks-v1a1\/mono.ts.m3u8",
-        "url": "https:\/\/tvsen3.b-cdn.net\/qUud8Nxs\/tracks-v1a1\/mono.ts.m3u8"
+        "url": "https:\/\/tvsen3.b-cdn.net\/qUud8Nxs\/tracks-v1a1\/mono.ts.m3u8",
+        "stream_link": "https:\/\/tvsen3.b-cdn.net\/qUud8Nxs\/tracks-v1a1\/mono.ts.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/tvsen6.aynaott.com\/FNHpYdAfsdrhgAdfsw\/index.m3u8",
-        "url": "https:\/\/tvsen6.aynaott.com\/FNHpYdAfsdrhgAdfsw\/index.m3u8"
+        "url": "https:\/\/tvsen6.aynaott.com\/FNHpYdAfsdrhgAdfsw\/index.m3u8",
+        "stream_link": "https:\/\/tvsen6.aynaott.com\/FNHpYdAfsdrhgAdfsw\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "https:\/\/tvsen3.b-cdn.net\/qUud8Nxs\/tracks-v1a1\/mono.ts.m3u8",
-        "url": "https:\/\/tvsen3.b-cdn.net\/qUud8Nxs\/tracks-v1a1\/mono.ts.m3u8"
+        "url": "https:\/\/tvsen3.b-cdn.net\/qUud8Nxs\/tracks-v1a1\/mono.ts.m3u8",
+        "stream_link": "https:\/\/tvsen3.b-cdn.net\/qUud8Nxs\/tracks-v1a1\/mono.ts.m3u8"
       }
     ],
     "url": "https:\/\/tvsen6.aynaott.com\/FNHpYdAfsdrhgAdfsw\/index.m3u8",
@@ -280,28 +280,28 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/boishakhi.sonarbanglatv.com\/boishakhi\/boishakhitv\/index.m3u8",
-        "url": "https:\/\/boishakhi.sonarbanglatv.com\/boishakhi\/boishakhitv\/index.m3u8"
+        "url": "https:\/\/boishakhi.sonarbanglatv.com\/boishakhi\/boishakhitv\/index.m3u8",
+        "stream_link": "https:\/\/boishakhi.sonarbanglatv.com\/boishakhi\/boishakhitv\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/429.ts",
-        "url": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/429.ts"
+        "url": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/429.ts",
+        "stream_link": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/429.ts"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/boishakhi.sonarbanglatv.com\/boishakhi\/boishakhitv\/index.m3u8",
-        "url": "https:\/\/boishakhi.sonarbanglatv.com\/boishakhi\/boishakhitv\/index.m3u8"
+        "url": "https:\/\/boishakhi.sonarbanglatv.com\/boishakhi\/boishakhitv\/index.m3u8",
+        "stream_link": "https:\/\/boishakhi.sonarbanglatv.com\/boishakhi\/boishakhitv\/index.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/429.ts",
-        "url": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/429.ts"
+        "url": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/429.ts",
+        "stream_link": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/429.ts"
       }
     ],
     "url": "https:\/\/boishakhi.sonarbanglatv.com\/boishakhi\/boishakhitv\/index.m3u8",
@@ -317,28 +317,28 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/dbcnews.stream\/tracks-v1a1\/mono.m3u8",
-        "url": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/dbcnews.stream\/tracks-v1a1\/mono.m3u8"
+        "url": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/dbcnews.stream\/tracks-v1a1\/mono.m3u8",
+        "stream_link": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/dbcnews.stream\/tracks-v1a1\/mono.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/420.ts",
-        "url": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/420.ts"
+        "url": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/420.ts",
+        "stream_link": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/420.ts"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/dbcnews.stream\/tracks-v1a1\/mono.m3u8",
-        "url": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/dbcnews.stream\/tracks-v1a1\/mono.m3u8"
+        "url": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/dbcnews.stream\/tracks-v1a1\/mono.m3u8",
+        "stream_link": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/dbcnews.stream\/tracks-v1a1\/mono.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/420.ts",
-        "url": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/420.ts"
+        "url": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/420.ts",
+        "stream_link": "http:\/\/premiumtvs.space\/live\/1Aoen7elp5\/IgMJ60tmAa\/420.ts"
       }
     ],
     "url": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/dbcnews.stream\/tracks-v1a1\/mono.m3u8",
@@ -354,64 +354,64 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/independent_tv.m3u8",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/independent_tv.m3u8"
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/independent_tv.m3u8",
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/independent_tv.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "http:\/\/premiumtvs.space\/live\/YqXTywueEV\/damp2purchase\/423.ts",
-        "url": "http:\/\/premiumtvs.space\/live\/YqXTywueEV\/damp2purchase\/423.ts"
+        "url": "http:\/\/premiumtvs.space\/live\/YqXTywueEV\/damp2purchase\/423.ts",
+        "stream_link": "http:\/\/premiumtvs.space\/live\/YqXTywueEV\/damp2purchase\/423.ts"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "http:\/\/rgkkw.live:8080\/live\/4dfoydR2gZ\/clever3still\/999.ts",
-        "url": "http:\/\/rgkkw.live:8080\/live\/4dfoydR2gZ\/clever3still\/999.ts"
+        "url": "http:\/\/rgkkw.live:8080\/live\/4dfoydR2gZ\/clever3still\/999.ts",
+        "stream_link": "http:\/\/rgkkw.live:8080\/live\/4dfoydR2gZ\/clever3still\/999.ts"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "http:\/\/premiumtvs.space\/live\/YqXTywueEV\/damp2purchase\/423.ts",
-        "url": "http:\/\/premiumtvs.space\/live\/YqXTywueEV\/damp2purchase\/423.ts"
+        "url": "http:\/\/premiumtvs.space\/live\/YqXTywueEV\/damp2purchase\/423.ts",
+        "stream_link": "http:\/\/premiumtvs.space\/live\/YqXTywueEV\/damp2purchase\/423.ts"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "stream_link": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/independent_tv\/index.m3u8",
-        "url": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/independent_tv\/index.m3u8"
+        "url": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/independent_tv\/index.m3u8",
+        "stream_link": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/independent_tv\/index.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/independent_tv.m3u8",
-        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/independent_tv.m3u8"
+        "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/independent_tv.m3u8",
+        "stream_link": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/independent_tv.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "stream_link": "http:\/\/premiumtvs.space\/live\/YqXTywueEV\/damp2purchase\/423.ts",
-        "url": "http:\/\/premiumtvs.space\/live\/YqXTywueEV\/damp2purchase\/423.ts"
+        "url": "http:\/\/premiumtvs.space\/live\/YqXTywueEV\/damp2purchase\/423.ts",
+        "stream_link": "http:\/\/premiumtvs.space\/live\/YqXTywueEV\/damp2purchase\/423.ts"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "stream_link": "http:\/\/rgkkw.live:8080\/live\/4dfoydR2gZ\/clever3still\/999.ts",
-        "url": "http:\/\/rgkkw.live:8080\/live\/4dfoydR2gZ\/clever3still\/999.ts"
+        "url": "http:\/\/rgkkw.live:8080\/live\/4dfoydR2gZ\/clever3still\/999.ts",
+        "stream_link": "http:\/\/rgkkw.live:8080\/live\/4dfoydR2gZ\/clever3still\/999.ts"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "stream_link": "http:\/\/premiumtvs.space\/live\/YqXTywueEV\/damp2purchase\/423.ts",
-        "url": "http:\/\/premiumtvs.space\/live\/YqXTywueEV\/damp2purchase\/423.ts"
+        "url": "http:\/\/premiumtvs.space\/live\/YqXTywueEV\/damp2purchase\/423.ts",
+        "stream_link": "http:\/\/premiumtvs.space\/live\/YqXTywueEV\/damp2purchase\/423.ts"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "stream_link": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/independent_tv\/index.m3u8",
-        "url": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/independent_tv\/index.m3u8"
+        "url": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/independent_tv\/index.m3u8",
+        "stream_link": "https:\/\/toffee.sm-monirul-islam-rs.workers.dev\/independent_tv\/index.m3u8"
       }
     ],
     "url": "https:\/\/drk6xq0vhn.gpcdn.net\/hls\/independent_tv.m3u8",
@@ -430,76 +430,64 @@
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "https:\/\/nkafmbewiff.gpcdn.net\/tile_4\/master.m3u8",
-        "stream_link": "https:\/\/nkafmbewiff.gpcdn.net\/tile_4\/master.m3u8"
+        "stream_link": "https:\/\/nkafmbewiff.gpcdn.net\/tile_4\/master.m3u8",
+        "url": "https:\/\/nkafmbewiff.gpcdn.net\/tile_4\/master.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "url": "http:\/\/103.118.76.228\/MAASRANGA-TVtest\/index.m3u8",
-        "stream_link": "http:\/\/103.118.76.228\/MAASRANGA-TVtest\/index.m3u8"
+        "stream_link": "http:\/\/103.118.76.228\/MAASRANGA-TVtest\/index.m3u8",
+        "url": "http:\/\/103.118.76.228\/MAASRANGA-TVtest\/index.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "url": "https:\/\/mtv.sunplex.live\/MAASRANGA\/index.m3u8",
-        "stream_link": "https:\/\/mtv.sunplex.live\/MAASRANGA\/index.m3u8"
+        "stream_link": "https:\/\/mtv.sunplex.live\/MAASRANGA\/index.m3u8",
+        "url": "https:\/\/mtv.sunplex.live\/MAASRANGA\/index.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "url": "https:\/\/tvsen6.aynaott.com\/dzxhhhbsdgtuiolui\/index.m3u8",
-        "stream_link": "https:\/\/tvsen6.aynaott.com\/dzxhhhbsdgtuiolui\/index.m3u8"
+        "stream_link": "https:\/\/tvsen6.aynaott.com\/dzxhhhbsdgtuiolui\/index.m3u8",
+        "url": "https:\/\/tvsen6.aynaott.com\/dzxhhhbsdgtuiolui\/index.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "url": "https:\/\/tvsen5.aynaott.com\/maasrangatv\/index.m3u8",
-        "stream_link": "https:\/\/tvsen5.aynaott.com\/maasrangatv\/index.m3u8"
-      },
-      {
-        "name": "Server 6",
-        "display_name": "Server 6",
-        "url": "https:\/\/mtv.sunplex.live\/MAASRANGA\/index.m3u8",
-        "stream_link": "https:\/\/mtv.sunplex.live\/MAASRANGA\/index.m3u8"
+        "stream_link": "https:\/\/mtv.sunplex.live\/MAASRANGA\/index.m3u8",
+        "url": "https:\/\/mtv.sunplex.live\/MAASRANGA\/index.m3u8"
       }
     ],
     "link_live": [
       {
         "name": "Server 1",
         "display_name": "Server 1",
-        "url": "https:\/\/nkafmbewiff.gpcdn.net\/tile_4\/master.m3u8",
-        "stream_link": "https:\/\/nkafmbewiff.gpcdn.net\/tile_4\/master.m3u8"
+        "stream_link": "https:\/\/nkafmbewiff.gpcdn.net\/tile_4\/master.m3u8",
+        "url": "https:\/\/nkafmbewiff.gpcdn.net\/tile_4\/master.m3u8"
       },
       {
         "name": "Server 2",
         "display_name": "Server 2",
-        "url": "http:\/\/103.118.76.228\/MAASRANGA-TVtest\/index.m3u8",
-        "stream_link": "http:\/\/103.118.76.228\/MAASRANGA-TVtest\/index.m3u8"
+        "stream_link": "http:\/\/103.118.76.228\/MAASRANGA-TVtest\/index.m3u8",
+        "url": "http:\/\/103.118.76.228\/MAASRANGA-TVtest\/index.m3u8"
       },
       {
         "name": "Server 3",
         "display_name": "Server 3",
-        "url": "https:\/\/mtv.sunplex.live\/MAASRANGA\/index.m3u8",
-        "stream_link": "https:\/\/mtv.sunplex.live\/MAASRANGA\/index.m3u8"
+        "stream_link": "https:\/\/mtv.sunplex.live\/MAASRANGA\/index.m3u8",
+        "url": "https:\/\/mtv.sunplex.live\/MAASRANGA\/index.m3u8"
       },
       {
         "name": "Server 4",
         "display_name": "Server 4",
-        "url": "https:\/\/tvsen6.aynaott.com\/dzxhhhbsdgtuiolui\/index.m3u8",
-        "stream_link": "https:\/\/tvsen6.aynaott.com\/dzxhhhbsdgtuiolui\/index.m3u8"
+        "stream_link": "https:\/\/tvsen6.aynaott.com\/dzxhhhbsdgtuiolui\/index.m3u8",
+        "url": "https:\/\/tvsen6.aynaott.com\/dzxhhhbsdgtuiolui\/index.m3u8"
       },
       {
         "name": "Server 5",
         "display_name": "Server 5",
-        "url": "https:\/\/tvsen5.aynaott.com\/maasrangatv\/index.m3u8",
-        "stream_link": "https:\/\/tvsen5.aynaott.com\/maasrangatv\/index.m3u8"
-      },
-      {
-        "name": "Server 6",
-        "display_name": "Server 6",
-        "url": "https:\/\/mtv.sunplex.live\/MAASRANGA\/index.m3u8",
-        "stream_link": "https:\/\/mtv.sunplex.live\/MAASRANGA\/index.m3u8"
+        "stream_link": "https:\/\/mtv.sunplex.live\/MAASRANGA\/index.m3u8",
+        "url": "https:\/\/mtv.sunplex.live\/MAASRANGA\/index.m3u8"
       }
     ],
     "url": "https:\/\/nkafmbewiff.gpcdn.net\/tile_4\/master.m3u8",
@@ -507,8 +495,7 @@
     "server2": "http:\/\/103.118.76.228\/MAASRANGA-TVtest\/index.m3u8",
     "server3": "https:\/\/mtv.sunplex.live\/MAASRANGA\/index.m3u8",
     "server4": "https:\/\/tvsen6.aynaott.com\/dzxhhhbsdgtuiolui\/index.m3u8",
-    "server5": "https:\/\/tvsen5.aynaott.com\/maasrangatv\/index.m3u8",
-    "server6": "https:\/\/mtv.sunplex.live\/MAASRANGA\/index.m3u8"
+    "server5": "https:\/\/mtv.sunplex.live\/MAASRANGA\/index.m3u8"
   },
   {
     "id": "13",
