@@ -1465,12 +1465,6 @@
         "display_name": "Server 3",
         "stream_link": "https:\/\/app.ncare.live\/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2\/anandatv.stream\/live-orgin\/anandatv.stream\/playlist.m3u8",
         "url": "https:\/\/app.ncare.live\/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2\/anandatv.stream\/live-orgin\/anandatv.stream\/playlist.m3u8"
-      },
-      {
-        "name": "Server 4",
-        "display_name": "Server 4",
-        "stream_link": "https:\/\/bd.toffeeplay.workers.dev\/live\/anandatv_22.m3u8",
-        "url": "https:\/\/bd.toffeeplay.workers.dev\/live\/anandatv_22.m3u8"
       }
     ],
     "link_live": [
@@ -1491,19 +1485,12 @@
         "display_name": "Server 3",
         "stream_link": "https:\/\/app.ncare.live\/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2\/anandatv.stream\/live-orgin\/anandatv.stream\/playlist.m3u8",
         "url": "https:\/\/app.ncare.live\/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2\/anandatv.stream\/live-orgin\/anandatv.stream\/playlist.m3u8"
-      },
-      {
-        "name": "Server 4",
-        "display_name": "Server 4",
-        "stream_link": "https:\/\/bd.toffeeplay.workers.dev\/live\/anandatv_22.m3u8",
-        "url": "https:\/\/bd.toffeeplay.workers.dev\/live\/anandatv_22.m3u8"
       }
     ],
     "url": "https:\/\/app.ncare.live\/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2\/anandatv.stream\/live-orgin\/anandatv.stream\/playlist.m3u8",
     "server1": "https:\/\/app.ncare.live\/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2\/anandatv.stream\/live-orgin\/anandatv.stream\/playlist.m3u8",
     "server2": "https:\/\/app24.jagobd.com.bd\/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2\/anandatv.stream\/index.m3u8",
-    "server3": "https:\/\/app.ncare.live\/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2\/anandatv.stream\/live-orgin\/anandatv.stream\/playlist.m3u8",
-    "server4": "https:\/\/bd.toffeeplay.workers.dev\/live\/anandatv_22.m3u8"
+    "server3": "https:\/\/app.ncare.live\/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2\/anandatv.stream\/live-orgin\/anandatv.stream\/playlist.m3u8"
   },
   {
     "id": "20",
